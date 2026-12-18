@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "take_id": "Kiwi_Lying/take2",
+  "role": "validate",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "pipeline_version": "v0.1.0",
+  "physical_object_id": "kiwi-plush-01",
+  "input_root": "SET_PRIVATE_ARCHIVE_ROOT",
+  "geometry": {
+    "T_rig_from_tactile": {
+      "R": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "t": [
+        0.0,
+        0.0,
+        -0.142363
+      ]
+    },
+    "geometry_origin": "explicit",
+    "geometry_profile": {
+      "cap_origin_to_contact_m": 0.0157,
+      "measured_date": "2026-11-21",
+      "measurement_chain_mm": {
+        "broad_face_to_contact": 4.7,
+        "cap_ring_top_to_broad_face": 11.0,
+        "rig_center_to_marker_ring_bottom": 6.663,
+        "ring_gap": 120.0
+      },
+      "measurement_sources": {
+        "broad_face_to_contact": "operator caliper 2026-10-11",
+        "cap_ring_top_to_broad_face": "force_sensor_cap.stl",
+        "rig_center_to_marker_ring_bottom": "marker_placement.py: 30mm sheet corner-aligned to the 25.2mm pad, down-slope offset 14.72mm calibrated against the board (nominal 15.00). Supersedes the 8.161mm CAD pad-centre value, which assumed a concentric marker.",
+        "ring_gap": "operator caliper 2026-10-12"
+      },
+      "physical_accuracy_status": "EXTRINSICS REUSED, NOT RE-FITTED. compare_aim against the 2026-11-20 post-scan stills -- the aim state the promoted fit was made under -- read 0.00/0.25/0.00 px median, reproducibly, both before and after this session's Polycam scan. Today's own noise floor, from two back-to-back check_aim runs with no operator action, was 0.00/0.00/0.00 px median (one 0.35 px max corner), consistent with the documented 0.00-0.12 px floor. The 0.25 px on 104122064169 is therefore above floor and real, but 5x below the 1.25 px that triggered the 2026-11-20 re-fit and comparable to the detector's own 0.35 px single-corner step. Post-scan vs pre-scan read 0.00/0.00/0.00 px, i.e. the scan disturbed nothing. A wave WAS recorded (rig_wave_20261121) and DISCARDED as unusable: it captured only 217 timesteps against the 2026-11-20 wave's 2269 (~0.9 Hz vs ~9.5 Hz) because the recorder was backgrounded with stderr captured to a file and OpenCV's per-camera-per-frame drawFrameAxes warning flood throttled the capture loop ~10x; offline_extrinsic_samples extracted 1 pairwise sample from it. The rig-model banner was verified before discarding and reads radius 20.848 mm, tilt 45.0 deg, tangential offset 2.400 mm (Known Issue 31's default correctly defers to rig_geometry). CONSEQUENCE: no live validate_extrinsics_depth was run this session, and per the 2026-11-21 Known Issue 31 addendum that test cannot be run retrospectively -- this session's extrinsics therefore rest on the 2026-11-20 fit's own validation (loop closure 0.7 mm/0.25 deg, depth agreement 3.9 mm/88.5 %) plus the 0.25 px aim comparison above. REGISTRATION: world scale k = 0.9988 against the calipered 84/124 mm board pitch (0.12 % short -- the best of any session in this project; implied tip misplacement 0.2 mm); registered scan tabletop +0.310 mm (200 mm radius) / +0.038 mm (300 mm) from the board plane; board pitch measured IN the scan 147.9/123.6/83.3 mm vs calipered 149.77/124.0/84.0 (0.3-1.25 % short, better than c11's 2-4 %), tag edges 63.4-64.5 mm vs 64.0 calipered; 3 of 4 tags decoded in the scan (tag 10 visibly smeared and blotched in the scan texture; it decodes fine in the live cameras, and three clean 36h11 decodes is positive evidence against a mirror since a mirrored tag does not decode at all); alignment s = 1.0070; joint-grid reprojection 2.105 px mean / 2.045 median, 0 of 45472 rejected, per-camera RMSE 3.11/1.92/1.71 px; det(R) = +1.000000000; object located from DEPTH and resolved by PROJECTION into all three cameras (cluster 3 scored 3/3 in-bbox, every rival 0/3 -- the script's own default pick was cluster 0, the 561x526 mm aluminium frame rails). STAGE 2 DEPTH ARM FAILED at +3.540 mm (300 mm radius) against a 3 mm limit and is a PROVEN ESTIMATOR DEFECT, not geometry: the 200 mm disc read -0.818 mm, and splitting the 300 mm disc into disjoint parts gave modal_surface +0.140 mm (inner disc) and -2.002 mm (200-300 mm annulus) with their UNION reading +4.547 mm -- a union outside the range spanned by its own two parts, which is arithmetically impossible for any consistent location estimator. A trimmed median (points within +-3 mm of the plane, no mode-selection step) is coherent across all three regions at +0.300/+0.509/+0.366 mm and agrees with the scan arm's +0.310/+0.038 mm. Cause: the +-25 mm band here is 55-60 % non-tabletop (frac_above_1mm 0.54-0.60, frac_above_3mm 0.34-0.44 -- frame rails, board paper, the bird, cables), so no single flat population dominates and several peaks sit inside modal_surface's 75 % rival threshold. BrownBird_Sitting (2026-11-20) shows the identical incoherence (+0.047/-2.303/+3.900 mm) and passed only because it landed under the limit. Accepted by operator decision 2026-11-21. TEMPLATE: 1777 vertices (1669 observed + 108 synthesized), 207 anchors, footprint plateaus at 15.0 cm from crop radius 0.100. Stage 4 FAILED both scored arms, both explained and neither a scan defect. (a) Height ratio 1.205 vs a 1.08 limit: the operator's 97 mm ruler EXCLUDED THE BEAK and no reconstruction can. Measured directly -- the template has 85 vertices (4.78 %) above 102 mm forming ONE cluster 31.0 mm wide reaching 116.9 mm, and the independent DEPTH cloud has 4314 points (2.25 %) forming ONE cluster 38.1 mm wide reaching 121.9 mm; body-only maxima with that cluster removed are 101.4 mm (template) and 102.0 mm (depth), agreeing to 0.6 mm, giving ratios 1.046 and 1.051 which both PASS. Operator confirmed the beak explanation. (b) Template-vs-depth max gap 4.6 mm vs a 3 mm limit: Known Issue 27, max compared to max across 1777 template vertices and ~1e6 depth points; the matched statistic is template p99 114.4 vs depth p99 112.3 = 2.1 mm, inside the limit, with the template ABOVE depth. Lateral, unscored: template min-area rectangle 146.1 x 104.1 mm over a 15-65 mm body slab vs an operator ruler 147 x 110 mm, where the operator's LENGTH WAS MEASURED HEAD-TO-TOE AND IS FEET-INCLUSIVE and so is not strictly comparable to the body slab. The Stage 3 riser-block vertical-scale gate was NOT run (operator instruction), so no independent vertical-scale measurement exists for this session; k = 0.9988 measures scale in the board plane only. check_registration_flip reports FAIL on its landmark-proximity arm (104122064169 at 0.203 m from the nearest registered scan point) because this scan is table-level and does not contain the camera poles; the only arm that can detect a mirror -- signed distance -- PASSED with 28919 points above the table and 0 below. CAPTURE: SIX pokes per take, not the five configured; all six verified genuine in take 1 by tip location (13.7-40.4 mm median from the template, 35-54 mm above the table, against Known Issue 18's 129-131 mm set-down reference) after ruling out a split poke (smallest inter-run gap 5.85 s). CONTACT DISTANCE GATE RAISED TO 0.05 m: the documented 0.04 m sat BELOW the stable plateau for this object and silently discarded real contact data -- on take 1 it flagged only 18 of 64 frames of poke 5 (1.726 N, the session's largest hold force) and 80 of 96 of poke 2; a sweep showed 0.05 through 0.15 m give an identical flagged set (501 frames take 1, 466 take 2, every poke complete), so 0.05 m is the bottom of the plateau and retains the widest margin against a set-down. This object's tip-to-template distances run higher than c11's 13-27 mm because it is a fur plush whose static-scan surface sits above the pressed fur. COLOUR: the saturation-based checks are inapplicable and worse than Known Issue 33 records -- measured at Stage 0 before any tracking existed, the object is darker than the table on every camera (dV -69/-72/-87) but its SATURATION CONTRAST CHANGES SIGN BETWEEN CAMERAS (dS -13/+6/+45), so no single --obj-min-saturation could work even in principle. check_aim's object arm failed in all three of its documented ways at once (nothing on 104122064031, a frame-edge sliver on 104122064169, a 7x7 px speck on 145522066514) and its instability on a static scene -- 27x56 px then 49x103 px on two back-to-back stills 30 s apart -- is the tell. Object extent was measured on the value channel instead (min side 119/129/137 px against a 90 px requirement, all PASS) using the newly promoted scripts/capture_gates/stage0_object_extent.py. RIG VISIBILITY: 2 of 3 cameras decoded >=2 rig tags with the tip in poke position (104122064031 tags [0,1] at 181 px margin, 145522066514 tags [0,2] at 35 px margin, 104122064169 ONE TAG ONLY at 129 px margin). This is rig azimuth, not framing -- the tag ring sits well inside 104122064169's frame; the operator elected to proceed and manage azimuth by hand rather than rotate the tube and re-verify. TRACKING: triangulation reprojection median 0.42/0.44/0.48 px (take 1) and 0.35/0.41/0.47 px (take 2), both inside the 0.5 px gate and both elevated relative to firm objects because fur gives the tracker no stable texture. Rig pose solved on 100 % of poke-hold frames in BOTH takes (494/494 and 463/463; 93.3 % and 96.2 % session-wide, the difference being the rested force baseline); in-hold joint axis scatter p90 2.09-5.15 deg (take 1) and 1.33-2.23 deg (take 2); joint re-fusion cut session-wide axis scatter p90 from 34.39 to 6.41 deg (take 1) and 40.74 to 5.72 deg (take 2). Neither take had a detectable pre-contact hold-still window (the rig was held in the air for the baseline), so run_cotracker cut from the measured contact frame keeping 3.0 s of lead-in: start frame 487 vs first contact 515 (take 1) and 411 vs 439 (take 2); no poke was trimmed in either take. sensor_to_rig_rotation remains an inherited identity, independently unverified. Stage 7 audit results are recorded in each package's CAVEATS.md.",
+      "profile_id": "brownbird_lying_20261121",
+      "rig_model": {
+        "radius_m": 0.020848,
+        "tangential_offset_m": 0.0024,
+        "tilt_deg": 45.0
+      },
+      "schema_version": 1,
+      "scope": "BrownBird_Lying poke session, 2026-11-21 (two takes on one scene). SAME PHYSICAL PLUSH as BrownBird_Sitting (2026-11-20), re-posed lying prone and re-glued; the scan, registration, table plane and template are new and specific to this pose. Rig geometry is byte-identical to brownbird_20261120, c11_20261102, yellowtoast_20261102, yellowpuff_20261109, brownsandwich_20261109 and cheeseblock_20261109 -- same rig, same cameras. UNLIKE brownbird_20261120, the camera extrinsics were NOT re-fitted for this session: fitted_extrinsics_20261120_tan24_loopfix is REUSED unchanged (see physical_accuracy_status).",
+      "sensor_to_rig_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sensor_to_rig_rotation_validation": "inherited identity; independently unverified",
+      "tactile_offset_m": 0.142363
+    },
+    "missing_pose_policy": "null; no fallback to raw",
+    "rig_field": "rig_pose_joint",
+    "tactile_field": "derive"
+  },
+  "export": {
+    "baseline_force_offset": [
+      [
+        0.00438423257627882,
+        0.0028215701370698652,
+        0.012726638483775171
+      ],
+      [
+        0.00281779910934321,
+        0.002727475094827448,
+        0.019249791956961297
+      ],
+      [
+        0.004475351952687259,
+        0.0004674524934927284,
+        0.014135795325411581
+      ],
+      [
+        0.001328515236619962,
+        0.0018838645892562036,
+        0.011773157785359718
+      ]
+    ],
+    "contact_frames": 466,
+    "contact_max_distance_m": 0.05,
+    "contact_rows_without_position": 0,
+    "contact_threshold_n": 0.23,
+    "missing_world_force_rows": 45
+  },
+  "tracking": {
+    "motion_scores": {
+      "contact_onset_frame": 438,
+      "excluded_cameras": [],
+      "fallback_cameras": [
+        "104122064031",
+        "104122064169",
+        "145522066514"
+      ],
+      "fallback_is_lower_bound": true,
+      "fallback_median_ratio": 0.8152459299728205,
+      "fallback_n": 206,
+      "fallback_p10_ratio": 0.6776914916985254,
+      "fallback_p90_ratio": 0.9539799629793466,
+      "fallback_spearman_rank": 0.8026528293987033,
+      "noise_floor_mm": 0.7,
+      "reference_frame": 411,
+      "sample_points": "data/BrownBird_Lying_take2_tracking_20261121/sample_points.h5",
+      "session": "scripts/rig_tracking/data/BrownBird_Lying_poke_20261121_take2",
+      "spearman_anchor_distance_vs_score": 0.7919816945721767,
+      "tracks": "data/BrownBird_Lying_take2_tracking_20261121/tracks_triangulated.h5"
+    },
+    "sample_points": {
+      "mesh": "data/meshes/20261121_BrownBird_Lying/plush_template_world.obj",
+      "num_points": 400,
+      "observed_surface": "data/meshes/20261121_BrownBird_Lying/plush_template_world_observed_surface.npy",
+      "oversample_factor": 50,
+      "seed": 0
+    },
+    "tracks_all_candidates": {
+      "cameras_dropped_when_packaged": [],
+      "packaged_from": "data/BrownBird_Lying_take2_tracking_20261121/tracks_all_candidates.h5",
+      "query_frame": 411,
+      "sample_points": "data/BrownBird_Lying_take2_tracking_20261121/sample_points.h5",
+      "session": "scripts/rig_tracking/data/BrownBird_Lying_poke_20261121_take2",
+      "start_frame": 411
+    },
+    "tracks_selected_100": {
+      "alpha_motion": 0.4,
+      "beta_track": 0.2,
+      "cameras_dropped_when_packaged": [],
+      "coverage_gap_max_mm": 23.45841451723629,
+      "coverage_gap_median_mm": 8.505981338930383,
+      "coverage_radius_m": 0.02,
+      "delta_coverage": 0.75,
+      "excluded_cameras": [],
+      "fallback_ratio_applied": 0.8152459299728205,
+      "gamma_multiview": 0.15,
+      "huber_delta_px": 5.0,
+      "irls_iters": 5,
+      "min_cameras": 2,
+      "min_valid_frames": 50,
+      "motion_scores": "data/BrownBird_Lying_take2_tracking_20261121/motion_scores.h5",
+      "n_candidates": 400,
+      "n_eligible": 301,
+      "n_selected": 100,
+      "nn_distance_median_mm": 11.583495401732344,
+      "nn_distance_min_mm": 7.851550353082208,
+      "noise_floor_mm": 0.7,
+      "packaged_from": "data/BrownBird_Lying_take2_tracking_20261121/tracks_selected_100.h5",
+      "query_frame": 411,
+      "ranked_within_source": true,
+      "sample_points": "data/BrownBird_Lying_take2_tracking_20261121/sample_points.h5",
+      "selected_from": "data/BrownBird_Lying_take2_tracking_20261121/tracks_triangulated.h5",
+      "session": "scripts/rig_tracking/data/BrownBird_Lying_poke_20261121_take2",
+      "spearman_anchor_distance_vs_score": 0.8350555055505551,
+      "start_frame": 411
+    }
+  },
+  "reconstruction_status": "evidence-backed recipe reconstruction, not complete original command transcript",
+  "limitations": [
+    "No execution-time commit/dirty patch recorded (camera_meta git_commit is null)",
+    "No immutable execution environment lock or checkpoint-to-take binding",
+    "Full ordered command transcript and all operator selections not certified complete",
+    "Sensor sample timestamp/sequence and per-camera exposure timestamps absent in capture manifest",
+    "No matching native high-rate force recording found",
+    "Off-workspace backup location and restore verification unknown",
+    "Raw-to-final numerical replay not executed in this audit",
+    "Public AND local package lack a standalone geometry profile; recover additive provenance from processed dataset snapshot"
+  ]
+}

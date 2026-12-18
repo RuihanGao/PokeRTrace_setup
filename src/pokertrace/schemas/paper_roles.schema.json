@@ -1,0 +1,67 @@
+{
+  "$id": "https://pokertrace.invalid/schema/1.0.0/paper_roles.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "dataset_version": {
+      "type": "string"
+    },
+    "excluded_local_packages": {
+      "items": {
+        "minLength": 1,
+        "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "policy": {
+      "type": "string"
+    },
+    "roles": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "enum": [
+              "paired_benchmark",
+              "single_capture",
+              "additional_captures"
+            ]
+          },
+          "paper_role": {
+            "enum": [
+              "fit",
+              "validate"
+            ]
+          },
+          "physical_object_id": {
+            "type": "string"
+          },
+          "take_id": {
+            "pattern": "^(BrownSandwich|CheeseBlock|YellowPuff|Octopus|BreadLoaf|Kiwi_Sitting|Kiwi_Lying|Cow)/take[123]$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "take_id",
+          "category",
+          "paper_role",
+          "physical_object_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "roles",
+    "excluded_local_packages",
+    "policy"
+  ],
+  "type": "object"
+}

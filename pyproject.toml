@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pokertrace"
+version = "0.1.0"
+description = "PokeRTrace capture, processing, and native scientific dataset tools"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-docs", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "Ruihan Gao"}]
+dependencies = ["numpy>=1.24,<3", "h5py>=3.8,<4", "jsonschema>=4.18,<5"]
+
+[project.optional-dependencies]
+hub = ["huggingface_hub>=1.0,<2"]
+visualization = ["matplotlib>=3.7,<4", "opencv-python-headless>=4.8,<5"]
+processing = ["scipy>=1.10,<2", "open3d==0.19.0", "opencv-contrib-python>=4.8,<5", "matplotlib>=3.7,<4"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+pokertrace = "pokertrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pokertrace*"]
+
+[tool.setuptools.package-data]
+pokertrace = ["_pipeline/**/*", "schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["**/__pycache__/*", "**/*.pyc"]

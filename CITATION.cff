@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using PokeRTrace."
+title: "PokeRTrace capture, processing and dataset tools"
+authors:
+  - family-names: Gao
+    given-names: Ruihan
+  - family-names: Wu
+    given-names: Yuhan
+version: 0.1.0
+repository-code: "https://github.com/RuihanGao/PokeRTrace_setup"
+url: "https://arxiv.org/abs/2612.14247"
+license: MIT

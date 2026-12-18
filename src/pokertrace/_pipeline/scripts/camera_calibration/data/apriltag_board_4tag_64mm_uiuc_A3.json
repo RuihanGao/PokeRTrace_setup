@@ -1,0 +1,59 @@
+{
+  "dictionary": "DICT_APRILTAG_36h11",
+  "tag_ids": [
+    10,
+    11,
+    12,
+    13
+  ],
+  "tag_size_m": 0.064,
+  "gap_h_m": 0.126,
+  "gap_v_m": 0.186,
+  "pitch_h_m": 0.19,
+  "pitch_v_m": 0.25,
+  "board_w_m": 0.254,
+  "board_h_m": 0.314,
+  "layout": "10 11 / 12 13, row-major, row 0 on the orientation-marker side",
+  "grid_frame": "grid_pose.py frame G: origin at tag 10's center. MEASURED on the real printed board 2026-10-05 (three cameras agreeing to ~1mm): +X points LEFT across the sheet and +Y points DOWN it, so tag 11 sits at negative X and tag 12 at positive Y. Mirrors grid_pose.BOARD_X_HAT / BOARD_Y_HAT.",
+  "grid_frame_x_hat": [
+    -1.0,
+    0.0,
+    0.0
+  ],
+  "grid_frame_y_hat": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "tag_centers_grid_frame_m": {
+    "10": [
+      -0.0,
+      0.0,
+      0.0
+    ],
+    "11": [
+      -0.19,
+      0.0,
+      0.0
+    ],
+    "12": [
+      -0.0,
+      0.25,
+      0.0
+    ],
+    "13": [
+      -0.19,
+      0.25,
+      0.0
+    ]
+  },
+  "orientation_marker": {
+    "marks_tag_id": 10,
+    "shape": "right_triangle",
+    "size_mm": 12.0,
+    "x_mm": -14.0,
+    "y_mm": 316.0,
+    "border_strip_edge": "10->11"
+  },
+  "measured_after_printing": null
+}

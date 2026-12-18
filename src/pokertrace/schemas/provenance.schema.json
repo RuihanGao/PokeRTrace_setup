@@ -1,0 +1,118 @@
+{
+  "$id": "https://pokertrace.invalid/schema/1.0.0/provenance.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "audit_source_commit": {
+      "pattern": "^[0-9a-f]{40}$",
+      "type": "string"
+    },
+    "calibration_file": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "calibration_wave": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "execution_code_commit": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{40}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "geometry_snapshot": {
+      "type": "object"
+    },
+    "mapping_status": {
+      "enum": [
+        "verified_by_all_released_file_hashes",
+        "inferred",
+        "unresolved"
+      ]
+    },
+    "original_capture": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "original_capture_evidence": {
+      "additionalProperties": false,
+      "properties": {
+        "fields_checked": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "retained_capture_fields_equal": {
+          "type": "boolean"
+        },
+        "rows": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "rows",
+        "fields_checked",
+        "retained_capture_fields_equal"
+      ],
+      "type": "object"
+    },
+    "processed_session": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "registration_link_status": {
+      "type": "string"
+    },
+    "registration_session": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "reproducibility_gaps": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "scan_template": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "source_references": {
+      "items": {
+        "$ref": "https://pokertrace.invalid/schema/1.0.0/source_reference.schema.json"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "mapping_status",
+    "processed_session",
+    "original_capture",
+    "original_capture_evidence",
+    "scan_template",
+    "registration_session",
+    "registration_link_status",
+    "calibration_wave",
+    "calibration_file",
+    "geometry_snapshot",
+    "execution_code_commit",
+    "audit_source_commit",
+    "source_references",
+    "reproducibility_gaps"
+  ],
+  "type": "object"
+}

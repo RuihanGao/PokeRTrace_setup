@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "take_id": "Cow/take2",
+  "role": "validate",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "pipeline_version": "v0.1.0",
+  "physical_object_id": "cow-01",
+  "input_root": "SET_PRIVATE_ARCHIVE_ROOT",
+  "geometry": {
+    "T_rig_from_tactile": {
+      "R": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "t": [
+        0.0,
+        0.0,
+        -0.142363
+      ]
+    },
+    "geometry_origin": "explicit",
+    "geometry_profile": {
+      "cap_origin_to_contact_m": 0.0157,
+      "measured_date": "2026-11-21",
+      "measurement_chain_mm": {
+        "broad_face_to_contact": 4.7,
+        "cap_ring_top_to_broad_face": 11.0,
+        "rig_center_to_marker_ring_bottom": 6.663,
+        "ring_gap": 120.0
+      },
+      "measurement_sources": {
+        "broad_face_to_contact": "operator caliper 2026-10-11",
+        "cap_ring_top_to_broad_face": "force_sensor_cap.stl",
+        "rig_center_to_marker_ring_bottom": "marker_placement.py: 30mm sheet corner-aligned to the 25.2mm pad, down-slope offset 14.72mm calibrated against the board (nominal 15.00). Supersedes the 8.161mm CAD pad-centre value, which assumed a concentric marker.",
+        "ring_gap": "operator caliper 2026-10-12"
+      },
+      "physical_accuracy_status": "EXTRINSICS REUSED, NOT RE-FITTED, and validated against depth. compare_aim read 0.00/0.12/0.00 px median on a same-session floor pair and 0.00/0.18/0.00 px against the BrownBird_Lying post-scan stills taken earlier the same day, so the cameras did not move between the two objects; the offline pairwise depth A/B run that morning on recorded frames scored the reused fit at overall median 3.8 mm / 88.3 % inlier, winning 6/6 directed pairs over the 2026-11-02 fit (depth took no part in fitting either candidate). REGISTRATION -- Stage 2 PASSED ALL FIVE ARMS, unlike BrownBird_Lying: world scale k = 0.9985 against the calipered 84/124 mm board pitch; registered scan tabletop -0.178 mm (200 mm) / -0.473 mm (300 mm) from the board plane; depth tabletop -1.385 / +0.336 mm, both inside the 3 mm limit although the 1.7 mm swing between NESTED radii is the same modal_surface instability that failed BrownBird_Lying; alignment s = 1.0193; joint-grid reprojection 2.111 px mean / 2.042 median, 0 of 27456 rejected; det(R) = +1.000000000; 3 of 4 board tags decoded in the scan (tag 11 smeared in the scan TEXTURE only -- a different tag than BrownBird_Lying's 10, confirming per-scan smearing rather than a board defect; all four decode in the live cameras). Scan scale measured in the scan is uniformly 1.6-1.7 % short (122.0/147.2/82.6 mm vs 124/149.77/84), i.e. ISOTROPIC, which a similarity absorbs exactly. Object located from DEPTH and resolved by PROJECTION: cluster 2 scored 3/3 in-bbox and every rival 0/3; the script's own default pick was again the 560 x 508 mm aluminium frame rails. TEMPLATE -- 2512 vertices (2285 observed + 227 synthesized), 271 anchors, crop radius 0.070 at the bottom of a 12.6 cm footprint plateau. Stage 4's height arm FAILED at ratio 1.364 (template max 79.1 mm vs an operator ruler of 58 mm) but the ruler was taken 'toe to highest point on the back, NOT the head'. The DEPTH arm PASSED at a 0.3 mm gap (template max 79.1 vs depth 79.4), the tightest template-vs-depth agreement in this programme. A height PROFILE along the long axis (logs/20261121/cow_height_profile.py) shows template and depth INDEPENDENTLY finding the same step: body bins (-56..+15 mm) reach 56.5-62.2 mm (template) and 58.9-65.9 mm (depth), head bins (+15..+56 mm) reach 74.5-79.1 and 75.9-80.1, agreeing to ~1 mm; template body p90 = 58.9 mm against the 58 mm ruler, ratio 1.016. Lateral min-area rectangle 119.4 x 48.5 mm vs a ruler 120 x 53 (0.995 / 0.915). COLOUR -- a THIRD regime, distinct from both earlier objects: the cow is neutral/cool and BIMODAL in value, 26-34 % of it brighter than the tabletop and 29-38 % much darker, so no single value bound brackets it. HUE separates (101-116 vs a table at 10-12, circular separation 84-88). check_aim's mask requires hue < 30, i.e. it selects the TABLE and excludes this object entirely, returning a 0x0 box on two cameras; its instability on a static scene (15x26 then 18x32 px on back-to-back stills) is the tell. Extent was measured on hue instead: 132x64 / 90x83 / 136x86 px, min side 64-86 px against a 90 px convention. THE OBJECT IS BELOW THAT SIZE BAR and the operator elected to proceed rather than re-scan; this is physical (120 x 53 x 58 mm against BrownBird's 147 x 110 x 97 mm), not a detector artifact. RIG VISIBILITY -- 2 of 3 cameras decoded >=2 rig tags with the tip in poke position (104122064031 one tag only at 176 px margin; 104122064169 tags [1,2] at 158 px; 145522066514 tags [0,1] at an 8 px margin, flagged TIGHT). The tight margin did NOT bite: rig pose solved on 100 % of poke-hold frames in both takes. CAPTURE -- six pokes per take, confirmed by the operator. Hold forces 0.88-2.33 N, roughly double the plush objects', as expected for hard foam. In-hold poses 550/550 and 530/530 (100 %); session-wide 93.2 % and 97.2 %; in-hold joint axis scatter p90 1.83-2.40 and 1.34-2.20 deg; joint re-fusion cut session-wide scatter p90 from 35.02 to 7.00 and 30.35 to 6.20 deg. On take 2 the force threshold band is 0.10-0.45 N, NOT the 0.06-0.45 the gate printed: at 0.06 the run COUNT is still six but it is a different six (poke 3 splits, pokes 4+5 merge), which the gate's own boundary-stability figure caught at +/-21.50 s. --contact-max-distance was swept and is completely flat from 0.03 to 0.12 m (562 frames, every poke complete), so the documented 0.04 sits mid-plateau here -- unlike BrownBird_Lying, where the same default sat BELOW the plateau and discarded real data. TRACKING -- take 2 triangulates at mean 0.22/0.25/0.28 px and median 0.16/0.19/0.22 px, the best in this programme and with no heavy tail. TAKE 1 HAS A HEAVY TAIL: median 0.26/0.24/0.35 px but mean 2.91/2.59/3.64, with 22 of 184 tracked points carrying their own median above 2 px -- consistent with specular highlights on a glossy surface sliding with the viewpoint rather than the object. See each package's CAVEATS.md for how that was handled and for the Stage 7 audit. sensor_to_rig_rotation remains an inherited identity, independently unverified.",
+      "profile_id": "cow_20261121",
+      "rig_model": {
+        "radius_m": 0.020848,
+        "tangential_offset_m": 0.0024,
+        "tilt_deg": 45.0
+      },
+      "schema_version": 1,
+      "scope": "Cow poke session, 2026-11-21 (two takes on one scene). A small glossy black-and-white HARD FOAM toy cow, 120 x 53 x 58 mm, glued to the tabletop; it deforms under a poke but far less than the plush objects. Rig geometry is byte-identical to brownbird_lying_20261121, brownbird_20261120, c11_20261102 and the other per-session profiles -- same rig, same cameras. Extrinsics are REUSED unchanged from fitted_extrinsics_20261120_tan24_loopfix, as for BrownBird_Lying earlier the same day.",
+      "sensor_to_rig_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sensor_to_rig_rotation_validation": "inherited identity; independently unverified",
+      "tactile_offset_m": 0.142363
+    },
+    "missing_pose_policy": "null; no fallback to raw",
+    "rig_field": "rig_pose_joint",
+    "tactile_field": "derive"
+  },
+  "export": {
+    "baseline_force_offset": [
+      [
+        0.007872661214481888,
+        0.003649881406885023,
+        0.012408170088912252
+      ],
+      [
+        0.0211716359192261,
+        0.011948504814153497,
+        0.01696293923096967
+      ],
+      [
+        0.011996839224385334,
+        -0.0047446484983118525,
+        0.02025556917077815
+      ],
+      [
+        0.00853946763435312,
+        0.0058658155757124785,
+        0.02346311488493317
+      ]
+    ],
+    "contact_frames": 539,
+    "contact_max_distance_m": 0.04,
+    "contact_rows_without_position": 0,
+    "contact_threshold_n": 0.26,
+    "missing_world_force_rows": 42
+  },
+  "tracking": {
+    "motion_scores": {
+      "contact_onset_frame": 435,
+      "excluded_cameras": [],
+      "fallback_cameras": [
+        "104122064031",
+        "104122064169",
+        "145522066514"
+      ],
+      "fallback_is_lower_bound": true,
+      "fallback_median_ratio": 0.6938186460002298,
+      "fallback_n": 184,
+      "fallback_p10_ratio": 0.44511923756118116,
+      "fallback_p90_ratio": 0.9003952920058804,
+      "fallback_spearman_rank": 0.7474215484194101,
+      "noise_floor_mm": 0.7,
+      "reference_frame": 407,
+      "sample_points": "data/Cow_take2_tracking_20261121/sample_points.h5",
+      "session": "scripts/rig_tracking/data/Cow_poke_20261121_take2",
+      "spearman_anchor_distance_vs_score": 0.6046024085824622,
+      "tracks": "data/Cow_take2_tracking_20261121/tracks_triangulated.h5"
+    },
+    "sample_points": {
+      "mesh": "data/meshes/20261121_Cow/plush_template_world.obj",
+      "num_points": 400,
+      "observed_surface": "data/meshes/20261121_Cow/plush_template_world_observed_surface.npy",
+      "oversample_factor": 50,
+      "seed": 0
+    },
+    "tracks_all_candidates": {
+      "cameras_dropped_when_packaged": [],
+      "packaged_from": "data/Cow_take2_tracking_20261121/tracks_all_candidates.h5",
+      "query_frame": 407,
+      "sample_points": "data/Cow_take2_tracking_20261121/sample_points.h5",
+      "session": "scripts/rig_tracking/data/Cow_poke_20261121_take2",
+      "start_frame": 407
+    },
+    "tracks_selected_100": {
+      "alpha_motion": 0.4,
+      "beta_track": 0.2,
+      "cameras_dropped_when_packaged": [],
+      "coverage_gap_max_mm": 16.232085323377547,
+      "coverage_gap_median_mm": 6.635206159910104,
+      "coverage_radius_m": 0.02,
+      "delta_coverage": 0.75,
+      "excluded_cameras": [],
+      "fallback_ratio_applied": 0.6938186460002298,
+      "gamma_multiview": 0.15,
+      "huber_delta_px": 5.0,
+      "irls_iters": 5,
+      "min_cameras": 2,
+      "min_valid_frames": 50,
+      "motion_scores": "data/Cow_take2_tracking_20261121/motion_scores.h5",
+      "n_candidates": 400,
+      "n_eligible": 291,
+      "n_selected": 100,
+      "nn_distance_median_mm": 8.227667847702579,
+      "nn_distance_min_mm": 6.098029495970475,
+      "noise_floor_mm": 0.7,
+      "packaged_from": "data/Cow_take2_tracking_20261121/tracks_selected_100.h5",
+      "query_frame": 407,
+      "ranked_within_source": true,
+      "sample_points": "data/Cow_take2_tracking_20261121/sample_points.h5",
+      "selected_from": "data/Cow_take2_tracking_20261121/tracks_triangulated.h5",
+      "session": "scripts/rig_tracking/data/Cow_poke_20261121_take2",
+      "spearman_anchor_distance_vs_score": 0.6332313231323131,
+      "start_frame": 407
+    }
+  },
+  "reconstruction_status": "evidence-backed recipe reconstruction, not complete original command transcript",
+  "limitations": [
+    "No execution-time commit/dirty patch recorded (camera_meta git_commit is null)",
+    "No immutable execution environment lock or checkpoint-to-take binding",
+    "Full ordered command transcript and all operator selections not certified complete",
+    "Sensor sample timestamp/sequence and per-camera exposure timestamps absent in capture manifest",
+    "No matching native high-rate force recording found",
+    "Off-workspace backup location and restore verification unknown",
+    "Raw-to-final numerical replay not executed in this audit",
+    "Public AND local package lack a standalone geometry profile; recover additive provenance from processed dataset snapshot"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "$id": "https://pokertrace.invalid/schema/1.0.0/validation.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "accepted_exceptions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "evidence": {
+      "items": {
+        "minLength": 1,
+        "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "historical_checks": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "metric_detail": {
+            "type": "string"
+          },
+          "passed": {
+            "type": "boolean"
+          },
+          "report": {
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+            "type": "string"
+          },
+          "sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "report",
+          "sha256",
+          "passed",
+          "metric_detail"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "not_run": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "scientific_status": {
+      "enum": [
+        "not_run",
+        "historical_evidence_with_exceptions",
+        "pass",
+        "fail",
+        "unresolved"
+      ]
+    },
+    "structural_status": {
+      "enum": [
+        "not_run",
+        "audit_pass_with_scope_limits",
+        "pass",
+        "fail"
+      ]
+    }
+  },
+  "required": [
+    "structural_status",
+    "scientific_status",
+    "accepted_exceptions",
+    "historical_checks",
+    "evidence",
+    "not_run"
+  ],
+  "type": "object"
+}

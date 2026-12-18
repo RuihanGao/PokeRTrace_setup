@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "take_id": "YellowPuff/take2",
+  "role": "fit",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "pipeline_version": "v0.1.0",
+  "physical_object_id": "yellowpuff-01",
+  "input_root": "SET_PRIVATE_ARCHIVE_ROOT",
+  "geometry": {
+    "T_rig_from_tactile": {
+      "R": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "t": [
+        0.0,
+        0.0,
+        -0.142363
+      ]
+    },
+    "geometry_origin": "explicit",
+    "geometry_profile": {
+      "cap_origin_to_contact_m": 0.0157,
+      "measured_date": "2026-11-09",
+      "measurement_chain_mm": {
+        "broad_face_to_contact": 4.7,
+        "cap_ring_top_to_broad_face": 11.0,
+        "rig_center_to_marker_ring_bottom": 6.663,
+        "ring_gap": 120.0
+      },
+      "measurement_sources": {
+        "broad_face_to_contact": "operator caliper 2026-10-11",
+        "cap_ring_top_to_broad_face": "force_sensor_cap.stl",
+        "rig_center_to_marker_ring_bottom": "marker_placement.py: 30mm sheet corner-aligned to the 25.2mm pad, down-slope offset 14.72mm calibrated against the board (nominal 15.00). Supersedes the 8.161mm CAD pad-centre value, which assumed a concentric marker.",
+        "ring_gap": "operator caliper 2026-10-12"
+      },
+      "physical_accuracy_status": "PENDING -- this field is rewritten at Stage 7 with the session's measured gate numbers. Established so far: cameras unmoved since the extrinsics fit (compare_aim median 0.38/0.35/0.79 px against the 2026-11-02 15:32 reference, 0.00-0.12 px noise floor; 2 px threshold). The riser-block vertical-scale gate is NOT being run this session (operator instruction), so c11's 34.605 mm rise against a calipered 34.0 mm block transfers only insofar as the rig model and camera poses are unchanged.",
+      "profile_id": "yellowpuff_20261109",
+      "rig_model": {
+        "radius_m": 0.020848,
+        "tangential_offset_m": 0.0024,
+        "tilt_deg": 45.0
+      },
+      "schema_version": 1,
+      "scope": "YellowPuff poke session, 2026-11-09. Byte-identical rig geometry to c11_20261102 and yellowtoast_20261102 -- same rig, same cameras, same extrinsics (fitted_extrinsics_20261102_loopfix, reused unchanged). Copied rather than referenced so a later re-measurement cannot retroactively alter this delivery.",
+      "sensor_to_rig_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sensor_to_rig_rotation_validation": "inherited identity; independently unverified",
+      "tactile_offset_m": 0.142363
+    },
+    "missing_pose_policy": "null; no fallback to raw",
+    "rig_field": "rig_pose_joint",
+    "tactile_field": "derive"
+  },
+  "export": {
+    "baseline_force_offset": [
+      [
+        0.001047538103932355,
+        0.003576657152734697,
+        0.007844306879216828
+      ],
+      [
+        0.0006678646065830183,
+        0.004277128189891936,
+        0.007504785440985607
+      ],
+      [
+        0.0018937818586815104,
+        0.003183039891707475,
+        0.016377711199583058
+      ],
+      [
+        0.0015048316995803343,
+        0.003818578420049814,
+        0.01619795552757849
+      ]
+    ],
+    "contact_frames": 631,
+    "contact_max_distance_m": 0.04,
+    "contact_rows_without_position": 0,
+    "contact_threshold_n": 0.15,
+    "missing_world_force_rows": 149
+  },
+  "tracking": {
+    "motion_scores": {
+      "contact_onset_frame": 440,
+      "excluded_cameras": [],
+      "fallback_cameras": [
+        "104122064031",
+        "104122064169",
+        "145522066514"
+      ],
+      "fallback_is_lower_bound": true,
+      "fallback_median_ratio": 0.7603580239319592,
+      "fallback_n": 204,
+      "fallback_p10_ratio": 0.528158363286672,
+      "fallback_p90_ratio": 0.9509097760359293,
+      "fallback_spearman_rank": 0.45906100034631175,
+      "noise_floor_mm": 0.7,
+      "reference_frame": 415,
+      "sample_points": "data/YellowPuff_tracking2_20261109/sample_points.h5",
+      "session": "scripts/rig_tracking/data/YellowPuff_poke2_20261109",
+      "spearman_anchor_distance_vs_score": 0.8119482092829559,
+      "tracks": "data/YellowPuff_tracking2_20261109/tracks_triangulated.h5"
+    },
+    "sample_points": {
+      "mesh": "data/meshes/20261109_YellowPuff_01/plush_template_world.obj",
+      "num_points": 400,
+      "observed_surface": "data/meshes/20261109_YellowPuff_01/plush_template_world_observed_surface.npy",
+      "oversample_factor": 50,
+      "seed": 0
+    },
+    "tracks_all_candidates": {
+      "cameras_dropped_when_packaged": [],
+      "packaged_from": "data/YellowPuff_tracking2_20261109/tracks_all_candidates.h5",
+      "query_frame": 415,
+      "sample_points": "data/YellowPuff_tracking2_20261109/sample_points.h5",
+      "session": "scripts/rig_tracking/data/YellowPuff_poke2_20261109",
+      "start_frame": 415
+    },
+    "tracks_selected_100": {
+      "alpha_motion": 0.4,
+      "beta_track": 0.2,
+      "cameras_dropped_when_packaged": [],
+      "coverage_gap_max_mm": 13.874924052322786,
+      "coverage_gap_median_mm": 6.763277193322732,
+      "coverage_radius_m": 0.02,
+      "delta_coverage": 0.75,
+      "excluded_cameras": [],
+      "fallback_ratio_applied": 0.7603580239319592,
+      "gamma_multiview": 0.15,
+      "huber_delta_px": 5.0,
+      "irls_iters": 5,
+      "min_cameras": 2,
+      "min_valid_frames": 50,
+      "motion_scores": "data/YellowPuff_tracking2_20261109/motion_scores.h5",
+      "n_candidates": 400,
+      "n_eligible": 281,
+      "n_selected": 100,
+      "nn_distance_median_mm": 10.303314270114099,
+      "nn_distance_min_mm": 6.485836408874243,
+      "noise_floor_mm": 0.7,
+      "packaged_from": "data/YellowPuff_tracking2_20261109/tracks_selected_100.h5",
+      "query_frame": 415,
+      "ranked_within_source": true,
+      "sample_points": "data/YellowPuff_tracking2_20261109/sample_points.h5",
+      "selected_from": "data/YellowPuff_tracking2_20261109/tracks_triangulated.h5",
+      "session": "scripts/rig_tracking/data/YellowPuff_poke2_20261109",
+      "spearman_anchor_distance_vs_score": 0.8026162616261625,
+      "start_frame": 415
+    }
+  },
+  "reconstruction_status": "evidence-backed recipe reconstruction, not complete original command transcript",
+  "limitations": [
+    "No execution-time commit/dirty patch recorded (camera_meta git_commit is null)",
+    "No immutable execution environment lock or checkpoint-to-take binding",
+    "Full ordered command transcript and all operator selections not certified complete",
+    "Sensor sample timestamp/sequence and per-camera exposure timestamps absent in capture manifest",
+    "No matching native high-rate force recording found",
+    "Off-workspace backup location and restore verification unknown",
+    "Raw-to-final numerical replay not executed in this audit",
+    "Public AND local package lack a standalone geometry profile; recover additive provenance from processed dataset snapshot"
+  ]
+}

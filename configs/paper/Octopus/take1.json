@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "take_id": "Octopus/take1",
+  "role": "fit",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "pipeline_version": "v0.1.0",
+  "physical_object_id": "octopus-01",
+  "input_root": "SET_PRIVATE_ARCHIVE_ROOT",
+  "geometry": {
+    "T_rig_from_tactile": {
+      "R": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "t": [
+        0.0,
+        0.0,
+        -0.142363
+      ]
+    },
+    "geometry_origin": "explicit",
+    "geometry_profile": {
+      "cap_origin_to_contact_m": 0.0157,
+      "measured_date": "2026-11-02",
+      "measurement_chain_mm": {
+        "broad_face_to_contact": 4.7,
+        "cap_ring_top_to_broad_face": 11.0,
+        "rig_center_to_marker_ring_bottom": 6.663,
+        "ring_gap": 120.0
+      },
+      "measurement_sources": {
+        "broad_face_to_contact": "operator caliper 2026-10-11",
+        "cap_ring_top_to_broad_face": "force_sensor_cap.stl",
+        "rig_center_to_marker_ring_bottom": "marker_placement.py: 30mm sheet corner-aligned to the 25.2mm pad, down-slope offset 14.72mm calibrated against the board (nominal 15.00). Supersedes the 8.161mm CAD pad-centre value, which assumed a concentric marker.",
+        "ring_gap": "operator caliper 2026-10-12"
+      },
+      "physical_accuracy_status": "riser rise 34.605 mm vs a calipered 34.0 mm block (+0.60); plush template height 99.5 mm vs operator ruler ~99 mm; extrinsics loop closure 3.8 mm",
+      "profile_id": "c11_20261102",
+      "rig_model": {
+        "radius_m": 0.020848,
+        "tangential_offset_m": 0.0024,
+        "tilt_deg": 45.0
+      },
+      "schema_version": 1,
+      "scope": "c11 poke session, 2026-11-02 calibration.",
+      "sensor_to_rig_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sensor_to_rig_rotation_validation": "inherited identity; independently unverified",
+      "tactile_offset_m": 0.142363
+    },
+    "missing_pose_policy": "null; no fallback to raw",
+    "rig_field": "rig_pose_joint",
+    "tactile_field": "derive"
+  },
+  "export": {
+    "baseline_force_offset": [
+      [
+        -0.0042530809699379574,
+        0.002183883598347174,
+        0.005055327915539176
+      ],
+      [
+        -0.004767870804470835,
+        0.0015838117649909515,
+        0.005031092147642778
+      ],
+      [
+        -0.0034485786981862626,
+        0.0015712039613956473,
+        0.012746877783399805
+      ],
+      [
+        -0.005182745019718103,
+        0.00204790444462842,
+        0.00551752640852213
+      ]
+    ],
+    "contact_frames": 545,
+    "contact_max_distance_m": null,
+    "contact_rows_without_position": 0,
+    "contact_threshold_n": 0.3,
+    "missing_world_force_rows": 89
+  },
+  "tracking": {
+    "motion_scores": {
+      "contact_onset_frame": 460,
+      "excluded_cameras": [],
+      "fallback_cameras": [
+        "104122064031",
+        "104122064169",
+        "145522066514"
+      ],
+      "fallback_is_lower_bound": true,
+      "fallback_median_ratio": 0.5225359340256697,
+      "fallback_n": 293,
+      "fallback_p10_ratio": 0.37319850451856906,
+      "fallback_p90_ratio": 0.9288146310533959,
+      "fallback_spearman_rank": 0.8384636008781933,
+      "noise_floor_mm": 0.7,
+      "reference_frame": 11,
+      "sample_points": "data/c11_tracking_20261102/sample_points.h5",
+      "session": "scripts/rig_tracking/data/c11_poke_20261102",
+      "spearman_anchor_distance_vs_score": 0.5286562933278667,
+      "tracks": "data/c11_tracking_20261102/tracks_triangulated.h5"
+    },
+    "sample_points": {
+      "mesh": "data/meshes/20261102_GingerBreadOctopus_04/plush_template_world.obj",
+      "num_points": 400,
+      "observed_surface": "data/meshes/20261102_GingerBreadOctopus_04/plush_template_world_observed_surface.npy",
+      "oversample_factor": 50,
+      "seed": 0
+    },
+    "tracks_all_candidates": {
+      "cameras_dropped_when_packaged": [],
+      "packaged_from": "data/c11_tracking_20261102/tracks_all_candidates.h5",
+      "query_frame": 11,
+      "sample_points": "data/c11_tracking_20261102/sample_points.h5",
+      "session": "scripts/rig_tracking/data/c11_poke_20261102",
+      "start_frame": 11
+    },
+    "tracks_selected_100": {
+      "alpha_motion": 0.4,
+      "beta_track": 0.2,
+      "cameras_dropped_when_packaged": [],
+      "coverage_gap_max_mm": 31.40811041305391,
+      "coverage_gap_median_mm": 10.626874699870173,
+      "coverage_radius_m": 0.02,
+      "delta_coverage": 0.75,
+      "excluded_cameras": [],
+      "fallback_ratio_applied": 0.5225359340256697,
+      "gamma_multiview": 0.15,
+      "huber_delta_px": 5.0,
+      "irls_iters": 5,
+      "min_cameras": 2,
+      "min_valid_frames": 50,
+      "motion_scores": "data/c11_tracking_20261102/motion_scores.h5",
+      "n_candidates": 400,
+      "n_eligible": 379,
+      "n_selected": 100,
+      "nn_distance_median_mm": 18.572453498341847,
+      "nn_distance_min_mm": 9.885883664744078,
+      "noise_floor_mm": 0.7,
+      "packaged_from": "data/c11_tracking_20261102/tracks_selected_100.h5",
+      "query_frame": 11,
+      "ranked_within_source": true,
+      "sample_points": "data/c11_tracking_20261102/sample_points.h5",
+      "selected_from": "data/c11_tracking_20261102/tracks_triangulated.h5",
+      "session": "scripts/rig_tracking/data/c11_poke_20261102",
+      "spearman_anchor_distance_vs_score": 0.6439483948394839,
+      "start_frame": 11
+    }
+  },
+  "reconstruction_status": "evidence-backed recipe reconstruction, not complete original command transcript",
+  "limitations": [
+    "No execution-time commit/dirty patch recorded (camera_meta git_commit is null)",
+    "No immutable execution environment lock or checkpoint-to-take binding",
+    "Full ordered command transcript and all operator selections not certified complete",
+    "Sensor sample timestamp/sequence and per-camera exposure timestamps absent in capture manifest",
+    "No matching native high-rate force recording found",
+    "Off-workspace backup location and restore verification unknown",
+    "Raw-to-final numerical replay not executed in this audit",
+    "Public AND local package lack a standalone geometry profile; recover additive provenance from processed dataset snapshot"
+  ]
+}

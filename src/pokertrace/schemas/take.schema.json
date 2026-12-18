@@ -1,0 +1,178 @@
+{
+  "$id": "https://pokertrace.invalid/schema/1.0.0/take.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "camera_serials": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "candidate_points": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "category": {
+      "enum": [
+        "paired_benchmark",
+        "single_capture",
+        "additional_captures"
+      ]
+    },
+    "configuration": {
+      "type": "string"
+    },
+    "duration_s": {
+      "exclusiveMinimum": 0,
+      "type": "number"
+    },
+    "effective_hz": {
+      "exclusiveMinimum": 0,
+      "type": "number"
+    },
+    "files": {
+      "items": {
+        "$ref": "https://pokertrace.invalid/schema/1.0.0/file.schema.json"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "force_convention": {
+      "const": "force_on_object_world_baseline_subtracted"
+    },
+    "frames": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "geometry_profile_id": {
+      "type": "string"
+    },
+    "geometry_profile_path": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "legacy_archive": {
+      "type": "string"
+    },
+    "local_package": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "object_id": {
+      "type": "string"
+    },
+    "paper_role": {
+      "enum": [
+        "fit",
+        "validate"
+      ]
+    },
+    "payload_root": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "physical_identity_evidence": {
+      "type": "string"
+    },
+    "physical_object_id": {
+      "type": "string"
+    },
+    "pose_source": {
+      "type": "string"
+    },
+    "provenance": {
+      "$ref": "https://pokertrace.invalid/schema/1.0.0/provenance.schema.json"
+    },
+    "published_pokes_merged_1s": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "release_status": {
+      "enum": [
+        "paper",
+        "additional",
+        "superseded",
+        "excluded",
+        "unresolved"
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "selected_3d_points": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "selected_points": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "take": {
+      "enum": [
+        "take1",
+        "take2",
+        "take3"
+      ]
+    },
+    "take_id": {
+      "pattern": "^(BrownSandwich|CheeseBlock|YellowPuff|Octopus|BreadLoaf|Kiwi_Sitting|Kiwi_Lying|Cow)/take[123]$",
+      "type": "string"
+    },
+    "timestamp_clock": {
+      "type": "string"
+    },
+    "tracking_start_frame": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "validation": {
+      "$ref": "https://pokertrace.invalid/schema/1.0.0/validation.schema.json"
+    }
+  },
+  "required": [
+    "object_id",
+    "physical_object_id",
+    "configuration",
+    "physical_identity_evidence",
+    "geometry_profile_id",
+    "pose_source",
+    "timestamp_clock",
+    "legacy_archive",
+    "schema_version",
+    "take_id",
+    "take",
+    "category",
+    "paper_role",
+    "release_status",
+    "payload_root",
+    "local_package",
+    "frames",
+    "duration_s",
+    "effective_hz",
+    "published_pokes_merged_1s",
+    "tracking_start_frame",
+    "camera_serials",
+    "candidate_points",
+    "selected_points",
+    "selected_3d_points",
+    "force_convention",
+    "geometry_profile_path",
+    "validation",
+    "provenance",
+    "files"
+  ],
+  "type": "object"
+}

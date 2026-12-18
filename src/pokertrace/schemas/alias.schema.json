@@ -1,0 +1,51 @@
+{
+  "$id": "https://pokertrace.invalid/schema/1.0.0/alias.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "aliases": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence": {
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+            "type": "string"
+          },
+          "local_package": {
+            "minLength": 1,
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+            "type": "string"
+          },
+          "mapping_status": {
+            "const": "verified_by_all_released_file_hashes"
+          },
+          "physical_object_id": {
+            "type": "string"
+          },
+          "public_take_id": {
+            "pattern": "^(BrownSandwich|CheeseBlock|YellowPuff|Octopus|BreadLoaf|Kiwi_Sitting|Kiwi_Lying|Cow)/take[123]$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "public_take_id",
+          "local_package",
+          "physical_object_id",
+          "mapping_status",
+          "evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "aliases"
+  ],
+  "type": "object"
+}

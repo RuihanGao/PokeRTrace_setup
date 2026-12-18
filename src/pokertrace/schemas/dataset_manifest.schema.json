@@ -1,0 +1,122 @@
+{
+  "$id": "https://pokertrace.invalid/schema/1.0.0/dataset_manifest.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "archive_root_alias": {
+      "const": "outer_zip"
+    },
+    "audit_date": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "type": "string"
+    },
+    "audit_source_commit": {
+      "type": "string"
+    },
+    "code_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "dataset_id": {
+      "const": "PokeRTrace"
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "demo_inventory": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "file_inventory": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "object_configuration_count": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "proposed_code_repository": {
+      "type": "string"
+    },
+    "proposed_hf_repository": {
+      "type": "string"
+    },
+    "published_manifest": {
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "source_archive": {
+      "additionalProperties": false,
+      "properties": {
+        "bytes": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "path": {
+          "minLength": 1,
+          "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "bytes",
+        "sha256"
+      ],
+      "type": "object"
+    },
+    "take_count": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "takes": {
+      "items": {
+        "$ref": "https://pokertrace.invalid/schema/1.0.0/take.schema.json"
+      },
+      "type": "array"
+    },
+    "version_status": {
+      "type": "string"
+    },
+    "workspace_root_alias": {
+      "const": "workspace"
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_id",
+    "dataset_version",
+    "version_status",
+    "audit_date",
+    "workspace_root_alias",
+    "archive_root_alias",
+    "code_version",
+    "audit_source_commit",
+    "source_archive",
+    "published_manifest",
+    "take_count",
+    "object_configuration_count",
+    "takes",
+    "file_inventory",
+    "demo_inventory",
+    "proposed_hf_repository",
+    "proposed_code_repository"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "take_id": "BrownSandwich/take2",
+  "role": "validate",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "pipeline_version": "v0.1.0",
+  "physical_object_id": "brownsandwich-01",
+  "input_root": "SET_PRIVATE_ARCHIVE_ROOT",
+  "geometry": {
+    "T_rig_from_tactile": {
+      "R": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "t": [
+        0.0,
+        0.0,
+        -0.142363
+      ]
+    },
+    "geometry_origin": "explicit",
+    "geometry_profile": {
+      "cap_origin_to_contact_m": 0.0157,
+      "measured_date": "2026-11-09",
+      "measurement_chain_mm": {
+        "broad_face_to_contact": 4.7,
+        "cap_ring_top_to_broad_face": 11.0,
+        "rig_center_to_marker_ring_bottom": 6.663,
+        "ring_gap": 120.0
+      },
+      "measurement_sources": {
+        "broad_face_to_contact": "operator caliper 2026-10-11",
+        "cap_ring_top_to_broad_face": "force_sensor_cap.stl",
+        "rig_center_to_marker_ring_bottom": "marker_placement.py: 30mm sheet corner-aligned to the 25.2mm pad, down-slope offset 14.72mm calibrated against the board (nominal 15.00). Supersedes the 8.161mm CAD pad-centre value, which assumed a concentric marker.",
+        "ring_gap": "operator caliper 2026-10-12"
+      },
+      "physical_accuracy_status": "PENDING -- populated after Stage 7. Stage 0-4 measured: cameras unmoved since the 2026-11-02 extrinsics fit (compare_aim median 0.00/0.00/0.00 px vs the YellowPuff postscan run, max 0.35 px; and 0.00/0.12/0.00 px across the Polycam scan itself); world scale k = 1.0012 against the calipered 84/124 mm board pitch (best of any session in this project, implied tip misplacement -0.2 mm); registered tabletop +0.246 mm (200 mm radius) / +0.278 mm (300 mm) from the board plane and depth tabletop -1.919/-2.001 mm; board pitch measured IN the scan 84.0/124.5/150.0 mm vs calipered 84.0/124.0/149.77; alignment s = 1.0055; joint-grid reprojection 3.31 px. Template max height 67.6 mm vs an operator ruler 66.3 mm (straight edge bridged across the apex) = ratio 1.019, and vs depth +1.48 mm pointwise over the top face. NOT met: the Stage 3 riser-block vertical-scale gate was not run (operator instruction), so no vertical-scale measurement exists for this session. sensor_to_rig_rotation remains an inherited identity, independently unverified.",
+      "profile_id": "brownsandwich_20261109",
+      "rig_model": {
+        "radius_m": 0.020848,
+        "tangential_offset_m": 0.0024,
+        "tilt_deg": 45.0
+      },
+      "schema_version": 1,
+      "scope": "BrownSandwich poke session, 2026-11-09 (two takes on one scene). Byte-identical rig geometry to c11_20261102, yellowtoast_20261102 and yellowpuff_20261109 -- same rig, same cameras, same extrinsics (fitted_extrinsics_20261102_loopfix, reused unchanged). Copied rather than referenced so a later re-measurement cannot retroactively alter this delivery.",
+      "sensor_to_rig_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sensor_to_rig_rotation_validation": "inherited identity; independently unverified",
+      "tactile_offset_m": 0.142363
+    },
+    "missing_pose_policy": "null; no fallback to raw",
+    "rig_field": "rig_pose_joint",
+    "tactile_field": "derive"
+  },
+  "export": {
+    "baseline_force_offset": [
+      [
+        0.01251776678240802,
+        0.0015451683467871183,
+        0.013510396971131664
+      ],
+      [
+        0.009629390386483038,
+        0.0013060528208524078,
+        0.014566935515816672
+      ],
+      [
+        0.013035437071987663,
+        -0.0028081670726077205,
+        0.009136861966676022
+      ],
+      [
+        0.009538832441510924,
+        -0.001738225793780153,
+        0.013514107768704374
+      ]
+    ],
+    "contact_frames": 626,
+    "contact_max_distance_m": 0.04,
+    "contact_rows_without_position": 0,
+    "contact_threshold_n": 0.26,
+    "missing_world_force_rows": 50
+  },
+  "tracking": {
+    "motion_scores": {
+      "contact_onset_frame": 577,
+      "excluded_cameras": [],
+      "fallback_cameras": [
+        "104122064031",
+        "104122064169",
+        "145522066514"
+      ],
+      "fallback_is_lower_bound": true,
+      "fallback_median_ratio": 0.6975948821223523,
+      "fallback_n": 202,
+      "fallback_p10_ratio": 0.49756951155181334,
+      "fallback_p90_ratio": 0.9112505267068972,
+      "fallback_spearman_rank": 0.47938743583938576,
+      "noise_floor_mm": 0.7,
+      "reference_frame": 379,
+      "sample_points": "data/BrownSandwich_take2_tracking_20261109/sample_points.h5",
+      "session": "scripts/rig_tracking/data/BrownSandwich_poke2_20261109",
+      "spearman_anchor_distance_vs_score": 0.7897694946935628,
+      "tracks": "data/BrownSandwich_take2_tracking_20261109/tracks_triangulated.h5"
+    },
+    "sample_points": {
+      "mesh": "data/meshes/20261109_BrownSandwich_01/plush_template_world.obj",
+      "num_points": 400,
+      "observed_surface": "data/meshes/20261109_BrownSandwich_01/plush_template_world_observed_surface.npy",
+      "oversample_factor": 50,
+      "seed": 0
+    },
+    "tracks_all_candidates": {
+      "cameras_dropped_when_packaged": [],
+      "packaged_from": "data/BrownSandwich_take2_tracking_20261109/tracks_all_candidates.h5",
+      "query_frame": 379,
+      "sample_points": "data/BrownSandwich_take2_tracking_20261109/sample_points.h5",
+      "session": "scripts/rig_tracking/data/BrownSandwich_poke2_20261109",
+      "start_frame": 379
+    },
+    "tracks_selected_100": {
+      "alpha_motion": 0.4,
+      "beta_track": 0.2,
+      "cameras_dropped_when_packaged": [],
+      "coverage_gap_max_mm": 19.30293629705665,
+      "coverage_gap_median_mm": 8.274146617248318,
+      "coverage_radius_m": 0.02,
+      "delta_coverage": 0.75,
+      "excluded_cameras": [],
+      "fallback_ratio_applied": 0.6975948821223523,
+      "gamma_multiview": 0.15,
+      "huber_delta_px": 5.0,
+      "irls_iters": 5,
+      "min_cameras": 2,
+      "min_valid_frames": 50,
+      "motion_scores": "data/BrownSandwich_take2_tracking_20261109/motion_scores.h5",
+      "n_candidates": 400,
+      "n_eligible": 370,
+      "n_selected": 100,
+      "nn_distance_median_mm": 11.551374543822151,
+      "nn_distance_min_mm": 7.389574450771164,
+      "noise_floor_mm": 0.7,
+      "packaged_from": "data/BrownSandwich_take2_tracking_20261109/tracks_selected_100.h5",
+      "query_frame": 379,
+      "ranked_within_source": true,
+      "sample_points": "data/BrownSandwich_take2_tracking_20261109/sample_points.h5",
+      "selected_from": "data/BrownSandwich_take2_tracking_20261109/tracks_triangulated.h5",
+      "session": "scripts/rig_tracking/data/BrownSandwich_poke2_20261109",
+      "spearman_anchor_distance_vs_score": 0.7348094809480947,
+      "start_frame": 379
+    }
+  },
+  "reconstruction_status": "evidence-backed recipe reconstruction, not complete original command transcript",
+  "limitations": [
+    "No execution-time commit/dirty patch recorded (camera_meta git_commit is null)",
+    "No immutable execution environment lock or checkpoint-to-take binding",
+    "Full ordered command transcript and all operator selections not certified complete",
+    "Sensor sample timestamp/sequence and per-camera exposure timestamps absent in capture manifest",
+    "No matching native high-rate force recording found",
+    "Off-workspace backup location and restore verification unknown",
+    "Raw-to-final numerical replay not executed in this audit"
+  ]
+}

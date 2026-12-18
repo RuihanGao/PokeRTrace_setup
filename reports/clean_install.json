@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "installation": "built wheel in fresh venv; isolated Python ignores workspace PYTHONPATH",
+  "takes": 14,
+  "heavy_dependencies_installed": {
+    "torch": false,
+    "rospy": false,
+    "pyrealsense2": false,
+    "open3d": false,
+    "cv2": false
+  }
+}

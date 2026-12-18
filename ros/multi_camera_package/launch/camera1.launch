@@ -1,0 +1,11 @@
+<launch>
+  <arg name="camera1_serial_no" />
+
+  <group ns="cam1">
+    <include file="$(find realsense2_camera)/launch/includes/nodelet.launch.xml">
+      <arg name="serial_no" value="$(arg camera1_serial_no)"/>
+      <arg name="tf_prefix" value="camera1"/>
+      <arg name="enable_sync" value="true"/>
+    </include>
+  </group>
+</launch>

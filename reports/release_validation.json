@@ -1,0 +1,192 @@
+{
+  "release": "0.1.0",
+  "dataset_version": "1.0.0",
+  "reader_tests_passed": 13,
+  "pipeline_test_modules": 87,
+  "pipeline_tests_passed": 1172,
+  "pipeline_tests_skipped": 9,
+  "pipeline_failures": 0,
+  "all_take_structural": "14/14 pass",
+  "video_frames_decoded": 62526,
+  "scientific_payload_files": 287,
+  "preserved_payload_bytes": 2016416438,
+  "representative_replay": "BrownSandwich take1 and take2 pose/force/contact/timestamps exact at tolerance zero",
+  "cpu_model_smoke": "CoTracker tiny CPU fixture passed; not a full GPU replay",
+  "hardware_acceptance": "not run; scheduled after vacation",
+  "gpu_solver_demo": "not run; CUDA driver unavailable",
+  "demo_preprocessing": "upstream builder incomplete; all-object final solver outputs pending",
+  "take_reports": [
+    {
+      "take_id": "BrownSandwich/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; sensor-to-rig rotation inherited identity",
+        "Open template; contact position is unsnapped tip",
+        "Stage4 max-to-max depth comparison fails at 4.1 mm; matched statistics pass, operator accepted; historical silhouette check limitation also documented"
+      ]
+    },
+    {
+      "take_id": "BrownSandwich/take2",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; sensor-to-rig rotation inherited identity",
+        "Open template; contact position is unsnapped tip",
+        "Stage4 max-to-max depth comparison fails at 4.1 mm; matched statistics pass, operator accepted; historical silhouette check limitation also documented"
+      ]
+    },
+    {
+      "take_id": "CheeseBlock/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; sensor-to-rig rotation inherited identity",
+        "Open template; silhouette threshold limitations documented",
+        "Original Stage5 whole-session threshold failed take1; subsequently revised/re-pinned in-hold criterion passes at 100 percent"
+      ]
+    },
+    {
+      "take_id": "CheeseBlock/take2",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; sensor-to-rig rotation inherited identity",
+        "Open template; silhouette threshold limitations documented",
+        "Original Stage5 whole-session threshold failed take1; subsequently revised/re-pinned in-hold criterion passes at 100 percent"
+      ]
+    },
+    {
+      "take_id": "YellowPuff/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; sensor-to-rig rotation inherited identity",
+        "Open template; deep indentation is not independently verified",
+        "Static tabletop set-down excluded by proximity criterion; baseline and geometry interpretation caveats"
+      ]
+    },
+    {
+      "take_id": "YellowPuff/take2",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; sensor-to-rig rotation inherited identity",
+        "Open template; deep indentation is not independently verified",
+        "Static tabletop set-down excluded by proximity criterion; baseline and geometry interpretation caveats"
+      ]
+    },
+    {
+      "take_id": "Octopus/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "fail",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "Retained November 2 calibration per final operator decision",
+        "Open template; 15 selected points image-only",
+        "Historical silhouette check later reported 25/26; do not label globally perfect"
+      ]
+    },
+    {
+      "take_id": "BreadLoaf/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "fail",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "scan02/v2 supersedes scan01/v1",
+        "Open template, 34 selected points image-only",
+        "Residual template/ruler height difference; independent depth agrees more closely",
+        "Three long holds; threshold/proximity and leading-window tracking policies differ from v1"
+      ]
+    },
+    {
+      "take_id": "Kiwi_Sitting/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "fail",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; inherited identity sensor rotation",
+        "Saturation gate failure accepted with silhouette evidence",
+        "Take1 third-camera median reprojection 0.61 px; later take cleaner"
+      ]
+    },
+    {
+      "take_id": "Kiwi_Sitting/take2",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "fail",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; inherited identity sensor rotation",
+        "Saturation gate failure accepted with silhouette evidence",
+        "Take1 third-camera median reprojection 0.61 px; later take cleaner"
+      ]
+    },
+    {
+      "take_id": "Kiwi_Lying/take1",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "fail",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; inherited identity sensor rotation",
+        "Stage2 depth arm and Stage4 height/depth arms failed and were investigated",
+        "Saturation gate inapplicable to low-saturation fur; silhouette evidence retained",
+        "Contact proximity increased to 0.05 m; six holds; ruler excludes beak"
+      ]
+    },
+    {
+      "take_id": "Kiwi_Lying/take2",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "fail",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "No riser-block test; inherited identity sensor rotation",
+        "Stage2 depth arm and Stage4 height/depth arms failed and were investigated",
+        "Saturation gate inapplicable to low-saturation fur; silhouette evidence retained",
+        "Contact proximity increased to 0.05 m; six holds; ruler excludes beak"
+      ]
+    },
+    {
+      "take_id": "Cow/take2",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "Small image extent and tight rig margin accepted",
+        "Stage4 height gate uses ruler excluding head; recorded shape evidence",
+        "Take1 excluded for measured track defect; take3 is recommended fit"
+      ]
+    },
+    {
+      "take_id": "Cow/take3",
+      "structural": "pass",
+      "video": "pass",
+      "legacy_saturation_heuristic": "pass",
+      "other_legacy_checks": "pass",
+      "historical_exceptions": [
+        "Small image extent and tight rig margin accepted",
+        "Stage4 height gate uses ruler excluding head; recorded shape evidence",
+        "Take1 excluded for measured track defect; take3 is recommended fit",
+        "Historical circular-envelope gate FAIL 81.447% vs 95%; separate footprint-polygon diagnostic 100%; retain failure and exception"
+      ]
+    }
+  ]
+}

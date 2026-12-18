@@ -1,0 +1,10 @@
+{
+  "code_version": "0.1.0",
+  "code_tag": "v0.1.0",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_version": "1.0.0",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "dataset_tag": "paper-v1",
+  "schema_version": "1.0.0",
+  "dependencies": "dependencies.lock.json"
+}

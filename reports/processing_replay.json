@@ -1,0 +1,70 @@
+[
+  {
+    "take_id": "BrownSandwich/take1",
+    "status": "pass",
+    "method": "recorded manifest to exported pose/force/contact fields; exact arrays, tolerance zero; no source mutation",
+    "comparisons": {
+      "t": true,
+      "T_world_rig": true,
+      "T_world_tactile": true,
+      "force_on_object_world_calibrated": true,
+      "contact_point_raw": true,
+      "contact_flag": true
+    },
+    "frames": 1427,
+    "command": [
+      "PROCESSING_PYTHON",
+      "${WORKSPACE}/release_work/PokeRTrace_setup/src/pokertrace/_pipeline/scripts/multimodal_sync/dataset_export.py",
+      "--session",
+      "${WORKSPACE}/scripts/rig_tracking/data/BrownSandwich_poke_20261109",
+      "--pose-source",
+      "joint",
+      "--geometry-config",
+      "${WORKSPACE}/release_work/replay/BrownSandwich__take1/geometry.json",
+      "--baseline-duration",
+      "45",
+      "--contact-threshold",
+      "0.26",
+      "--contact-max-distance",
+      "0.04",
+      "--mesh-alignment",
+      "${WORKSPACE}/mesh_alignment_bs_20261109.json",
+      "--output",
+      "${WORKSPACE}/release_work/replay/BrownSandwich__take1/dataset.json"
+    ]
+  },
+  {
+    "take_id": "BrownSandwich/take2",
+    "status": "pass",
+    "method": "recorded manifest to exported pose/force/contact fields; exact arrays, tolerance zero; no source mutation",
+    "comparisons": {
+      "t": true,
+      "T_world_rig": true,
+      "T_world_tactile": true,
+      "force_on_object_world_calibrated": true,
+      "contact_point_raw": true,
+      "contact_flag": true
+    },
+    "frames": 1635,
+    "command": [
+      "PROCESSING_PYTHON",
+      "${WORKSPACE}/release_work/PokeRTrace_setup/src/pokertrace/_pipeline/scripts/multimodal_sync/dataset_export.py",
+      "--session",
+      "${WORKSPACE}/scripts/rig_tracking/data/BrownSandwich_poke2_20261109",
+      "--pose-source",
+      "joint",
+      "--geometry-config",
+      "${WORKSPACE}/release_work/replay/BrownSandwich__take2/geometry.json",
+      "--baseline-duration",
+      "45",
+      "--contact-threshold",
+      "0.26",
+      "--contact-max-distance",
+      "0.04",
+      "--mesh-alignment",
+      "${WORKSPACE}/mesh_alignment_bs_20261109.json",
+      "--output",
+      "${WORKSPACE}/release_work/replay/BrownSandwich__take2/dataset.json"
+    ]
+  }
+]

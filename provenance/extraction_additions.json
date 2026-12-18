@@ -1,0 +1,8 @@
+[
+  {
+    "source": "scripts/tactile_sensor/fixtures/sample_message.json",
+    "sha256": "f2334b7253c0a5d09d7fc72969b52bbf610c0d20f829ac81ab4460a3ef4f7c8a",
+    "reason": "Reviewed test fixture required by sensor parser tests; contains sample sensor readings, no credentials",
+    "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/fixtures/sample_message.json"
+  }
+]

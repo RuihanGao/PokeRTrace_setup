@@ -1,0 +1,1700 @@
+{
+  "source_repository": "https://github.com/RuihanGao/VideoSim_hardware",
+  "source_commit": "716ba97bb26cae5c9db2c0029da304930194be0a",
+  "files": [
+    {
+      "source": "OPERATOR_GUIDE.md",
+      "original_sha256": "dac8437c30f632a9ef68c4ef9499a336adb2b47a894434ad94d37e6a41d4debb",
+      "destination": "src/pokertrace/_pipeline/OPERATOR_GUIDE.md",
+      "action": "parameterize",
+      "extracted_sha256": "dac8437c30f632a9ef68c4ef9499a336adb2b47a894434ad94d37e6a41d4debb"
+    },
+    {
+      "source": "PIPELINE.md",
+      "original_sha256": "6a0f741e16e0520bcb07fec9107adcbecc24b41c299d051596403fa2422ec6d7",
+      "destination": "src/pokertrace/_pipeline/PIPELINE.md",
+      "action": "parameterize",
+      "extracted_sha256": "6a0f741e16e0520bcb07fec9107adcbecc24b41c299d051596403fa2422ec6d7"
+    },
+    {
+      "source": "_doc/DATA_CAPTURE_PIPELINE.md",
+      "original_sha256": "157323e6ee41f1ac59eeea85b79febf702c1558f011a76bf488f2492a4047e7e",
+      "destination": "src/pokertrace/_pipeline/_doc/DATA_CAPTURE_PIPELINE.md",
+      "action": "parameterize",
+      "extracted_sha256": "157323e6ee41f1ac59eeea85b79febf702c1558f011a76bf488f2492a4047e7e"
+    },
+    {
+      "source": "_doc/pose_source_contract.md",
+      "original_sha256": "3f76a78a925d1fd6340bd92e1b65e53838d45acbfc92b6e2c8b6755fd4e2306d",
+      "destination": "src/pokertrace/_pipeline/_doc/pose_source_contract.md",
+      "action": "parameterize",
+      "extracted_sha256": "3f76a78a925d1fd6340bd92e1b65e53838d45acbfc92b6e2c8b6755fd4e2306d"
+    },
+    {
+      "source": "logs/20261102/toast/saturation_gate_investigation.py",
+      "original_sha256": "f7b6014bc65ed58bd270870eeba7c577713cbbd010babbd7a17816220ad60484",
+      "destination": "src/pokertrace/_pipeline/scripts/diagnostics/saturation_gate_investigation.py",
+      "action": "promote-from-logs",
+      "extracted_sha256": "f7b6014bc65ed58bd270870eeba7c577713cbbd010babbd7a17816220ad60484"
+    },
+    {
+      "source": "logs/20261109/aim_headroom.py",
+      "original_sha256": "476218c38e161a34c682c12ea89010a3b39a72419588c28fc77d8c9156d8dd33",
+      "destination": "src/pokertrace/_pipeline/scripts/diagnostics/aim_headroom.py",
+      "action": "promote-from-logs",
+      "extracted_sha256": "476218c38e161a34c682c12ea89010a3b39a72419588c28fc77d8c9156d8dd33"
+    },
+    {
+      "source": "logs/20261109/bs_repin_modal_surface.py",
+      "original_sha256": "007a0dbad8ac70532643d3a575d32ff949eaf099a082a71098943dd4c391a28b",
+      "destination": "src/pokertrace/_pipeline/scripts/diagnostics/bs_repin_modal_surface.py",
+      "action": "promote-from-logs",
+      "extracted_sha256": "007a0dbad8ac70532643d3a575d32ff949eaf099a082a71098943dd4c391a28b"
+    },
+    {
+      "source": "logs/20261121/cow_envelope_shape.py",
+      "original_sha256": "6d7c24cf3a6a55e00b9e0ec1dc08d72a05027674150ace5517bb3c07d65c87e6",
+      "destination": "src/pokertrace/_pipeline/scripts/diagnostics/cow_envelope_shape.py",
+      "action": "promote-from-logs",
+      "extracted_sha256": "6d7c24cf3a6a55e00b9e0ec1dc08d72a05027674150ace5517bb3c07d65c87e6"
+    },
+    {
+      "source": "logs/20261121/refit/offline_depth_ab.py",
+      "original_sha256": "afb861615402a457835613e9a37ccdd5c754db0ab62c5a18a8b9a147741c5914",
+      "destination": "src/pokertrace/_pipeline/scripts/diagnostics/offline_depth_ab.py",
+      "action": "promote-from-logs",
+      "extracted_sha256": "afb861615402a457835613e9a37ccdd5c754db0ab62c5a18a8b9a147741c5914"
+    },
+    {
+      "source": "scripts/camera_calibration/README.md",
+      "original_sha256": "993cdb7e8d2aa9b8e5ca9369bcefd0bab888c9a70673504d941399c2414d03ff",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/README.md",
+      "action": "parameterize",
+      "extracted_sha256": "993cdb7e8d2aa9b8e5ca9369bcefd0bab888c9a70673504d941399c2414d03ff"
+    },
+    {
+      "source": "scripts/camera_calibration/adopt_factory_intrinsics.py",
+      "original_sha256": "d2588227dc4825fa9f9f73ba720871dfbcd2da9a0f3540f2c46225b5f4769086",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/adopt_factory_intrinsics.py",
+      "action": "parameterize",
+      "extracted_sha256": "d2588227dc4825fa9f9f73ba720871dfbcd2da9a0f3540f2c46225b5f4769086"
+    },
+    {
+      "source": "scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc.json",
+      "original_sha256": "d45af36b998adda7da8d7fefffc4501966bbb52f887f644d8698b8762f51ce76",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc.json",
+      "action": "keep",
+      "extracted_sha256": "d45af36b998adda7da8d7fefffc4501966bbb52f887f644d8698b8762f51ce76"
+    },
+    {
+      "source": "scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc.pdf",
+      "original_sha256": "50354bbb0883953d5a5604deec14793a9fecc07647631a4a4b00d01d49121ee0",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc.pdf",
+      "action": "keep",
+      "extracted_sha256": "50354bbb0883953d5a5604deec14793a9fecc07647631a4a4b00d01d49121ee0"
+    },
+    {
+      "source": "scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc.png",
+      "original_sha256": "0af8bf7d9c88ae75d75276a9a7a2bdbbd758ce4f573a89d2d6a7455b5bee4b89",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc.png",
+      "action": "keep",
+      "extracted_sha256": "0af8bf7d9c88ae75d75276a9a7a2bdbbd758ce4f573a89d2d6a7455b5bee4b89"
+    },
+    {
+      "source": "scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc_A3.json",
+      "original_sha256": "f691f21f1c95b64238f1b264b8856051b1dc53971b3f6c1e8cbe5e464aaf8d91",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc_A3.json",
+      "action": "keep",
+      "extracted_sha256": "f691f21f1c95b64238f1b264b8856051b1dc53971b3f6c1e8cbe5e464aaf8d91"
+    },
+    {
+      "source": "scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc_A3.pdf",
+      "original_sha256": "405d4712553727c3403138823173d11583b9ddc9ab6e447e7523d5e2954da2bb",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc_A3.pdf",
+      "action": "keep",
+      "extracted_sha256": "405d4712553727c3403138823173d11583b9ddc9ab6e447e7523d5e2954da2bb"
+    },
+    {
+      "source": "scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc_A3.png",
+      "original_sha256": "b8d8205a2890e87903471eaad3c7b7fc85d22476437762bc444dc41246f9e9d4",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/apriltag_board_4tag_64mm_uiuc_A3.png",
+      "action": "keep",
+      "extracted_sha256": "b8d8205a2890e87903471eaad3c7b7fc85d22476437762bc444dc41246f9e9d4"
+    },
+    {
+      "source": "scripts/camera_calibration/data/checkerboard_pattern_13x8_18mm.pdf",
+      "original_sha256": "c3b13dc87c339dcf38b0319366162c596bd2fd4af47f1a8493408b63f33b2e92",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/checkerboard_pattern_13x8_18mm.pdf",
+      "action": "keep",
+      "extracted_sha256": "c3b13dc87c339dcf38b0319366162c596bd2fd4af47f1a8493408b63f33b2e92"
+    },
+    {
+      "source": "scripts/camera_calibration/data/checkerboard_pattern_13x8_18mm.png",
+      "original_sha256": "cc455cb81ca6eb5f2ad0767c70b7d7ed8cee250d41c1beeeabb0f5faf1da27ea",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/data/checkerboard_pattern_13x8_18mm.png",
+      "action": "keep",
+      "extracted_sha256": "cc455cb81ca6eb5f2ad0767c70b7d7ed8cee250d41c1beeeabb0f5faf1da27ea"
+    },
+    {
+      "source": "scripts/camera_calibration/image_capture/check_realsense_id.py",
+      "original_sha256": "9afd623f8625d06c25a660b16b82e70cd3f3a6302b3460b737f2f1d27f80a888",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/image_capture/check_realsense_id.py",
+      "action": "parameterize",
+      "extracted_sha256": "9afd623f8625d06c25a660b16b82e70cd3f3a6302b3460b737f2f1d27f80a888"
+    },
+    {
+      "source": "scripts/camera_calibration/image_capture/take_realsense_image.py",
+      "original_sha256": "635ed82940d993d34aa7d20bdf2498e9a5b3694fa21cc145ebfe51f0dbb4e055",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/image_capture/take_realsense_image.py",
+      "action": "parameterize",
+      "extracted_sha256": "635ed82940d993d34aa7d20bdf2498e9a5b3694fa21cc145ebfe51f0dbb4e055"
+    },
+    {
+      "source": "scripts/camera_calibration/intrinsic_calibration.py",
+      "original_sha256": "b5aa39cf15a2af20a226db46b8d227924301369dc133e2db7cfc096cfe5fa6ab",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/intrinsic_calibration.py",
+      "action": "parameterize",
+      "extracted_sha256": "b5aa39cf15a2af20a226db46b8d227924301369dc133e2db7cfc096cfe5fa6ab"
+    },
+    {
+      "source": "scripts/camera_calibration/stereo_calibration.py",
+      "original_sha256": "3252fb16b3bfee115a141ff963e52fe9da707346cbae98b070634bef0fa05c36",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/stereo_calibration.py",
+      "action": "parameterize",
+      "extracted_sha256": "3252fb16b3bfee115a141ff963e52fe9da707346cbae98b070634bef0fa05c36"
+    },
+    {
+      "source": "scripts/camera_calibration/test_adopt_factory_intrinsics.py",
+      "original_sha256": "a2d65595b08858a917e878ac0b6f3a25b0d360d0111838a5460599210e20a269",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/test_adopt_factory_intrinsics.py",
+      "action": "keep",
+      "extracted_sha256": "a2d65595b08858a917e878ac0b6f3a25b0d360d0111838a5460599210e20a269"
+    },
+    {
+      "source": "scripts/camera_calibration/utils/calib_io.py",
+      "original_sha256": "91b39beb38ba6b17eb65d93404f1a676817f633dfa27cf9fcbbf3a9a69f875cb",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/utils/calib_io.py",
+      "action": "parameterize",
+      "extracted_sha256": "91b39beb38ba6b17eb65d93404f1a676817f633dfa27cf9fcbbf3a9a69f875cb"
+    },
+    {
+      "source": "scripts/camera_calibration/utils/generate_apriltag_board.py",
+      "original_sha256": "340a790904b9a2dd7f51ddd4aabdfb553a5dd0cce442baeb098dad3fe6575464",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/utils/generate_apriltag_board.py",
+      "action": "parameterize",
+      "extracted_sha256": "340a790904b9a2dd7f51ddd4aabdfb553a5dd0cce442baeb098dad3fe6575464"
+    },
+    {
+      "source": "scripts/camera_calibration/utils/generate_checkerboard.py",
+      "original_sha256": "cebbe7d41abe792e4a0f8d92013dda1022d50710d97cfa404225157fefa864e2",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/utils/generate_checkerboard.py",
+      "action": "parameterize",
+      "extracted_sha256": "cebbe7d41abe792e4a0f8d92013dda1022d50710d97cfa404225157fefa864e2"
+    },
+    {
+      "source": "scripts/camera_calibration/utils/test_generate_apriltag_board.py",
+      "original_sha256": "998e61972c99ed74ca62649b35af83cb645271285b9288acdadc2949cb833d38",
+      "destination": "src/pokertrace/_pipeline/scripts/camera_calibration/utils/test_generate_apriltag_board.py",
+      "action": "keep",
+      "extracted_sha256": "998e61972c99ed74ca62649b35af83cb645271285b9288acdadc2949cb833d38"
+    },
+    {
+      "source": "scripts/capture_gates/_common.py",
+      "original_sha256": "5292c9534183158845e44aac1dcd457c5a6e2d915312e8ccbddce36c9635c1a6",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/_common.py",
+      "action": "parameterize",
+      "extracted_sha256": "5292c9534183158845e44aac1dcd457c5a6e2d915312e8ccbddce36c9635c1a6"
+    },
+    {
+      "source": "scripts/capture_gates/stage0_object_extent.py",
+      "original_sha256": "8f95e8073c41396e94cfbaf132de4d7ed3b505dd08f81f2e7484edb11894f07a",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage0_object_extent.py",
+      "action": "parameterize",
+      "extracted_sha256": "8f95e8073c41396e94cfbaf132de4d7ed3b505dd08f81f2e7484edb11894f07a"
+    },
+    {
+      "source": "scripts/capture_gates/stage0_rig_visibility.py",
+      "original_sha256": "6a3ec5c35c702bf80c6a4a312b305d0dda69c1bce94554bf987e4480ac786cf8",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage0_rig_visibility.py",
+      "action": "parameterize",
+      "extracted_sha256": "6a3ec5c35c702bf80c6a4a312b305d0dda69c1bce94554bf987e4480ac786cf8"
+    },
+    {
+      "source": "scripts/capture_gates/stage2_registration_gate.py",
+      "original_sha256": "df74417bb8a188992bbc4f49f7aeb6d6d204d8b3e9036b7550a8a69113a95266",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage2_registration_gate.py",
+      "action": "parameterize",
+      "extracted_sha256": "df74417bb8a188992bbc4f49f7aeb6d6d204d8b3e9036b7550a8a69113a95266"
+    },
+    {
+      "source": "scripts/capture_gates/stage4_template_gate.py",
+      "original_sha256": "8ec8722ccfe16260285f8f2d95aeb537d35e160541d25dadb1c0a0eeeabaca98",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage4_template_gate.py",
+      "action": "parameterize",
+      "extracted_sha256": "8ec8722ccfe16260285f8f2d95aeb537d35e160541d25dadb1c0a0eeeabaca98"
+    },
+    {
+      "source": "scripts/capture_gates/stage5_capture_gate.py",
+      "original_sha256": "0e414bfbb50e690a5445f57cd2868ac629acf67cee05e58d5e25f47045ed190a",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage5_capture_gate.py",
+      "action": "parameterize",
+      "extracted_sha256": "0e414bfbb50e690a5445f57cd2868ac629acf67cee05e58d5e25f47045ed190a"
+    },
+    {
+      "source": "scripts/capture_gates/stage7_audit.py",
+      "original_sha256": "2c4656f339bf76b60f8d27d06e3f122bb3825c4decca850249be250b48e686fb",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage7_audit.py",
+      "action": "parameterize",
+      "extracted_sha256": "2c4656f339bf76b60f8d27d06e3f122bb3825c4decca850249be250b48e686fb"
+    },
+    {
+      "source": "scripts/capture_gates/stage7_html_layers.py",
+      "original_sha256": "924cf6be4c12faf9575c950521233ca477b1b1734865a5f45e2f1531f5aa7fba",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/stage7_html_layers.py",
+      "action": "parameterize",
+      "extracted_sha256": "924cf6be4c12faf9575c950521233ca477b1b1734865a5f45e2f1531f5aa7fba"
+    },
+    {
+      "source": "scripts/capture_gates/test_common.py",
+      "original_sha256": "1e61f1a4c304b2fff6611de9bf4332e96c94545f7f93b7a1f61e3e39b42c2eb2",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/test_common.py",
+      "action": "keep",
+      "extracted_sha256": "1e61f1a4c304b2fff6611de9bf4332e96c94545f7f93b7a1f61e3e39b42c2eb2"
+    },
+    {
+      "source": "scripts/capture_gates/test_stage0_object_extent.py",
+      "original_sha256": "c51d6791290e9f04b19f401297d7de25dd9a13d50b59632e81501e0dd311f0bf",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/test_stage0_object_extent.py",
+      "action": "keep",
+      "extracted_sha256": "c51d6791290e9f04b19f401297d7de25dd9a13d50b59632e81501e0dd311f0bf"
+    },
+    {
+      "source": "scripts/capture_gates/test_stage0_rig_visibility.py",
+      "original_sha256": "2cd7edfbd5ae9f195cbc4b9398d8eb9566a97720c9f33569aeb6dd813e368c6a",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/test_stage0_rig_visibility.py",
+      "action": "keep",
+      "extracted_sha256": "2cd7edfbd5ae9f195cbc4b9398d8eb9566a97720c9f33569aeb6dd813e368c6a"
+    },
+    {
+      "source": "scripts/capture_gates/test_stage5_capture_gate.py",
+      "original_sha256": "dbad282329299ce44352474869bd45680232755b11deb6c49add21b874448682",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/test_stage5_capture_gate.py",
+      "action": "keep",
+      "extracted_sha256": "dbad282329299ce44352474869bd45680232755b11deb6c49add21b874448682"
+    },
+    {
+      "source": "scripts/capture_gates/test_stage7_audit.py",
+      "original_sha256": "3641bc48792bed6e70116b3eaaf7d09d42fb55abd66e6b2e9e496d6c6b12b16d",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/test_stage7_audit.py",
+      "action": "keep",
+      "extracted_sha256": "3641bc48792bed6e70116b3eaaf7d09d42fb55abd66e6b2e9e496d6c6b12b16d"
+    },
+    {
+      "source": "scripts/capture_gates/test_stage7_html_layers.py",
+      "original_sha256": "7ad9de1322c18b376a625263d0588d752860c03502cd63fb95a73875ebad562b",
+      "destination": "src/pokertrace/_pipeline/scripts/capture_gates/test_stage7_html_layers.py",
+      "action": "keep",
+      "extracted_sha256": "7ad9de1322c18b376a625263d0588d752860c03502cd63fb95a73875ebad562b"
+    },
+    {
+      "source": "scripts/multimodal_sync/count_html_layers.py",
+      "original_sha256": "b52907b25076725ce06dc75d7b438ff7397904935485568c689594040f8efcf0",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/count_html_layers.py",
+      "action": "parameterize",
+      "extracted_sha256": "b52907b25076725ce06dc75d7b438ff7397904935485568c689594040f8efcf0"
+    },
+    {
+      "source": "scripts/multimodal_sync/dataset_export.py",
+      "original_sha256": "03853e710748df22a92aee8974e3e1c81df2fad2c382b328bb7b9401a61a57a6",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/dataset_export.py",
+      "action": "parameterize",
+      "extracted_sha256": "03853e710748df22a92aee8974e3e1c81df2fad2c382b328bb7b9401a61a57a6"
+    },
+    {
+      "source": "scripts/multimodal_sync/make_export_session.py",
+      "original_sha256": "9e3bddd9d75849ac2d4bb5eb7e2f66243a738ea7a25632d6d0b3231840e7ef41",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/make_export_session.py",
+      "action": "parameterize",
+      "extracted_sha256": "9e3bddd9d75849ac2d4bb5eb7e2f66243a738ea7a25632d6d0b3231840e7ef41"
+    },
+    {
+      "source": "scripts/multimodal_sync/multimodal_recorder.py",
+      "original_sha256": "3ca717725da5604e59e69a7f63e0ad8496c9babc0425ed118030b034259eccb4",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/multimodal_recorder.py",
+      "action": "parameterize",
+      "extracted_sha256": "c57a18a24a60d1c33bd4cec168442c3ee7fb09d4cb44b4cb53b1b140c707a368"
+    },
+    {
+      "source": "scripts/multimodal_sync/playback_session.py",
+      "original_sha256": "572161af22f5eb68cf0a52d1963b113a77cc3f2fc201baadf6f35d090a673505",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/playback_session.py",
+      "action": "parameterize",
+      "extracted_sha256": "572161af22f5eb68cf0a52d1963b113a77cc3f2fc201baadf6f35d090a673505"
+    },
+    {
+      "source": "scripts/multimodal_sync/scene_export_threejs.py",
+      "original_sha256": "a88f53b3444a457ede6589ecfad389bb00cfa655ca282cd6000904cfaf92a3af",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/scene_export_threejs.py",
+      "action": "parameterize",
+      "extracted_sha256": "a88f53b3444a457ede6589ecfad389bb00cfa655ca282cd6000904cfaf92a3af"
+    },
+    {
+      "source": "scripts/multimodal_sync/scene_visualizer_3d.py",
+      "original_sha256": "36388e8d42b4e265fdad0e4c31fddb6e1cdcbe0f2124a82b7ae3fb408edf01d2",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/scene_visualizer_3d.py",
+      "action": "parameterize",
+      "extracted_sha256": "36388e8d42b4e265fdad0e4c31fddb6e1cdcbe0f2124a82b7ae3fb408edf01d2"
+    },
+    {
+      "source": "scripts/multimodal_sync/scene_visualizer_open3d.py",
+      "original_sha256": "8bcdc1e5b72519e6f1b600908b154c34a88ae0c7bfbd66cddf1f4b35bd92a801",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/scene_visualizer_open3d.py",
+      "action": "parameterize",
+      "extracted_sha256": "8bcdc1e5b72519e6f1b600908b154c34a88ae0c7bfbd66cddf1f4b35bd92a801"
+    },
+    {
+      "source": "scripts/multimodal_sync/sync_core.py",
+      "original_sha256": "ef447fcf267cfd3d82e71b1cb642d90481b96cd2d38a9b5c54b2988d08f1c8a0",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/sync_core.py",
+      "action": "parameterize",
+      "extracted_sha256": "ef447fcf267cfd3d82e71b1cb642d90481b96cd2d38a9b5c54b2988d08f1c8a0"
+    },
+    {
+      "source": "scripts/multimodal_sync/sync_node.py",
+      "original_sha256": "e1d85e788656546b236521bfeac3ebf9cb1c4fcec0205f76338c27c02d555e6d",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/sync_node.py",
+      "action": "parameterize",
+      "extracted_sha256": "e1d85e788656546b236521bfeac3ebf9cb1c4fcec0205f76338c27c02d555e6d"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_dataset_export.py",
+      "original_sha256": "af16f22fbcb4505b751f00bb7414e975acec995c192f4e628f51563e29de9a86",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_dataset_export.py",
+      "action": "keep",
+      "extracted_sha256": "af16f22fbcb4505b751f00bb7414e975acec995c192f4e628f51563e29de9a86"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_geometry_configuration.py",
+      "original_sha256": "92b90b473ed20c6bf67fe237f4360cf924593cfe47d4645010bdb6bf016e3621",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_geometry_configuration.py",
+      "action": "keep",
+      "extracted_sha256": "92b90b473ed20c6bf67fe237f4360cf924593cfe47d4645010bdb6bf016e3621"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_make_export_session.py",
+      "original_sha256": "2737a502cd9a422ad54e7c5a925303d772af5e2c3d9dd05a708875a54ba6732e",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_make_export_session.py",
+      "action": "keep",
+      "extracted_sha256": "2737a502cd9a422ad54e7c5a925303d772af5e2c3d9dd05a708875a54ba6732e"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_multimodal_recorder.py",
+      "original_sha256": "f9d0116877454c190c8db0e1b91f279dbe3fc6bfaf03dc33276372317e03b806",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_multimodal_recorder.py",
+      "action": "keep",
+      "extracted_sha256": "f9d0116877454c190c8db0e1b91f279dbe3fc6bfaf03dc33276372317e03b806"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_playback_session.py",
+      "original_sha256": "33acb5eb9bc969c304d14f95f8d48dd8aa826b83eaa2533459d3bd107a900458",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_playback_session.py",
+      "action": "keep",
+      "extracted_sha256": "33acb5eb9bc969c304d14f95f8d48dd8aa826b83eaa2533459d3bd107a900458"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_pose_source_contract.py",
+      "original_sha256": "480d0459b4f9d55a87e45013ed379eb4de364680d59444eb8feb685a5b6f8dac",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_pose_source_contract.py",
+      "action": "keep",
+      "extracted_sha256": "2fa82a854275272ef97eb474dc39a7dcfc1e95252ae57edb8ddfb3aae02a688d"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_scene_dataset_forces.py",
+      "original_sha256": "9e21bd40de101b3a94c56026c56321f6ed182acd0e3d9e90626fea9ca289eea1",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_scene_dataset_forces.py",
+      "action": "keep",
+      "extracted_sha256": "9e21bd40de101b3a94c56026c56321f6ed182acd0e3d9e90626fea9ca289eea1"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_scene_export_threejs.py",
+      "original_sha256": "7677212bfcb9aaba5e9fff7caa025273e96ee09641bd11a85b6136883c1ce915",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_scene_export_threejs.py",
+      "action": "keep",
+      "extracted_sha256": "7677212bfcb9aaba5e9fff7caa025273e96ee09641bd11a85b6136883c1ce915"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_scene_visualizer_3d.py",
+      "original_sha256": "3b757e94075d1368bbd688878027d6ee3d564ca74b8fc01ece4663910a1beb9c",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_scene_visualizer_3d.py",
+      "action": "keep",
+      "extracted_sha256": "3b757e94075d1368bbd688878027d6ee3d564ca74b8fc01ece4663910a1beb9c"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_scene_visualizer_open3d.py",
+      "original_sha256": "eb391ad1d0bc4422171a14a20ec85b8d32d85d2c31879b59d11f52593e6d74cf",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_scene_visualizer_open3d.py",
+      "action": "keep",
+      "extracted_sha256": "eb391ad1d0bc4422171a14a20ec85b8d32d85d2c31879b59d11f52593e6d74cf"
+    },
+    {
+      "source": "scripts/multimodal_sync/test_sync_core.py",
+      "original_sha256": "495a25c0ecdd2b2a45cc7720a087999d948c1f1fd1646ec7fb857037def9172d",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/test_sync_core.py",
+      "action": "keep",
+      "extracted_sha256": "495a25c0ecdd2b2a45cc7720a087999d948c1f1fd1646ec7fb857037def9172d"
+    },
+    {
+      "source": "scripts/multimodal_sync/vendor/OrbitControls-0.128.0.js",
+      "original_sha256": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/vendor/OrbitControls-0.128.0.js",
+      "action": "keep",
+      "extracted_sha256": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2"
+    },
+    {
+      "source": "scripts/multimodal_sync/vendor/TrackballControls-0.128.0.js",
+      "original_sha256": "1c93edf3e796bab21c3ca738c565168fcab1f5cfe8110b31917e004e84806ad1",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/vendor/TrackballControls-0.128.0.js",
+      "action": "keep",
+      "extracted_sha256": "1c93edf3e796bab21c3ca738c565168fcab1f5cfe8110b31917e004e84806ad1"
+    },
+    {
+      "source": "scripts/multimodal_sync/vendor/three-0.128.0.min.js",
+      "original_sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+      "destination": "src/pokertrace/_pipeline/scripts/multimodal_sync/vendor/three-0.128.0.min.js",
+      "action": "keep",
+      "extracted_sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2"
+    },
+    {
+      "source": "scripts/rig_tracking/analyze_extrinsic_samples.py",
+      "original_sha256": "1f8d044e5a40cf2edd07f3ded21a6037ced3c8b1f39d972b2be614afceb990ee",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/analyze_extrinsic_samples.py",
+      "action": "parameterize",
+      "extracted_sha256": "1f8d044e5a40cf2edd07f3ded21a6037ced3c8b1f39d972b2be614afceb990ee"
+    },
+    {
+      "source": "scripts/rig_tracking/bandwidth_check.py",
+      "original_sha256": "b46098032c9d0dbf82e265befdad5fe4ba30eada1b7b7eb2308413264abea287",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/bandwidth_check.py",
+      "action": "parameterize",
+      "extracted_sha256": "b46098032c9d0dbf82e265befdad5fe4ba30eada1b7b7eb2308413264abea287"
+    },
+    {
+      "source": "scripts/rig_tracking/board_extrinsics.py",
+      "original_sha256": "972aaebc91d9f8e1823481daddf4f5dd6fdc6066968e33439f9502aef748e9b2",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/board_extrinsics.py",
+      "action": "parameterize",
+      "extracted_sha256": "972aaebc91d9f8e1823481daddf4f5dd6fdc6066968e33439f9502aef748e9b2"
+    },
+    {
+      "source": "scripts/rig_tracking/board_scale_check.py",
+      "original_sha256": "38147865f2d7ebb464955763efbcf0ae945419c33647aafdc9c3834df51ef059",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/board_scale_check.py",
+      "action": "parameterize",
+      "extracted_sha256": "38147865f2d7ebb464955763efbcf0ae945419c33647aafdc9c3834df51ef059"
+    },
+    {
+      "source": "scripts/rig_tracking/cad_geometry.py",
+      "original_sha256": "252fbfc91f9b44e6ee7a37aaf2aadd907b107eba6d28e77ff00f525247f51eb1",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/cad_geometry.py",
+      "action": "parameterize",
+      "extracted_sha256": "252fbfc91f9b44e6ee7a37aaf2aadd907b107eba6d28e77ff00f525247f51eb1"
+    },
+    {
+      "source": "scripts/rig_tracking/calibrate_marker_offset.py",
+      "original_sha256": "4226191bafac85950a909608a14bcab2f22090d8a2da9a45eb667341ac017b5a",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/calibrate_marker_offset.py",
+      "action": "parameterize",
+      "extracted_sha256": "78548a7f71752ca4d5233b7540e5fbea67b7b34991fcd5fc92778587da994e51"
+    },
+    {
+      "source": "scripts/rig_tracking/calibrate_rig_radius.py",
+      "original_sha256": "58536c166c3c03aacd367b45427b1d74a18b7c1c696446ce0c775f7d7fceb1dd",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/calibrate_rig_radius.py",
+      "action": "parameterize",
+      "extracted_sha256": "aff6892214c3c3950227a49639558c6b652922716d9826254e61cb6ea68139aa"
+    },
+    {
+      "source": "scripts/rig_tracking/capture_aim_reference.py",
+      "original_sha256": "fe6e86c81d64b0fcfff28bc3024fc766bbf8530615a00e1af280de8d60be57c7",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/capture_aim_reference.py",
+      "action": "parameterize",
+      "extracted_sha256": "fe6e86c81d64b0fcfff28bc3024fc766bbf8530615a00e1af280de8d60be57c7"
+    },
+    {
+      "source": "scripts/rig_tracking/check_aim.py",
+      "original_sha256": "a65121fef4f16b6fa1e87728610918463f645831ed43ccf4072b146816af9245",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/check_aim.py",
+      "action": "parameterize",
+      "extracted_sha256": "a65121fef4f16b6fa1e87728610918463f645831ed43ccf4072b146816af9245"
+    },
+    {
+      "source": "scripts/rig_tracking/compare_aim.py",
+      "original_sha256": "ec59ca9d668e2fad9e20ad65c19a98f328fc70089335114ee9ef7a6dd756a0b8",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/compare_aim.py",
+      "action": "parameterize",
+      "extracted_sha256": "ec59ca9d668e2fad9e20ad65c19a98f328fc70089335114ee9ef7a6dd756a0b8"
+    },
+    {
+      "source": "scripts/rig_tracking/compute_extrinsics.py",
+      "original_sha256": "35a9d0455633a0b4e87700ac1bbff66587e5bed06b3df0c9c200326cc16d0afc",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/compute_extrinsics.py",
+      "action": "parameterize",
+      "extracted_sha256": "35a9d0455633a0b4e87700ac1bbff66587e5bed06b3df0c9c200326cc16d0afc"
+    },
+    {
+      "source": "scripts/rig_tracking/contact_review.py",
+      "original_sha256": "e800665a1b8ab192a90d8c907656f7129b58b6b2ec9a924731a572b08e8cc31b",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/contact_review.py",
+      "action": "parameterize",
+      "extracted_sha256": "e800665a1b8ab192a90d8c907656f7129b58b6b2ec9a924731a572b08e8cc31b"
+    },
+    {
+      "source": "scripts/rig_tracking/corner_refinement_probe.py",
+      "original_sha256": "08b47d03a7c4c6a82231df5c5437ba1395c2509dc03a09977bda1ef5254ba49f",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/corner_refinement_probe.py",
+      "action": "parameterize",
+      "extracted_sha256": "08b47d03a7c4c6a82231df5c5437ba1395c2509dc03a09977bda1ef5254ba49f"
+    },
+    {
+      "source": "scripts/rig_tracking/extrinsics_consistency_probe.py",
+      "original_sha256": "2e7adf1e77763b179b242ce5c83ee84fc6bceeb9a9c43ad0c6277cca7a242630",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/extrinsics_consistency_probe.py",
+      "action": "parameterize",
+      "extracted_sha256": "2e7adf1e77763b179b242ce5c83ee84fc6bceeb9a9c43ad0c6277cca7a242630"
+    },
+    {
+      "source": "scripts/rig_tracking/extrinsics_fit.py",
+      "original_sha256": "268f78d04da8e4616c75ef86a55abbdb01ac16529021fc4c45d92decc94f3d50",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/extrinsics_fit.py",
+      "action": "parameterize",
+      "extracted_sha256": "268f78d04da8e4616c75ef86a55abbdb01ac16529021fc4c45d92decc94f3d50"
+    },
+    {
+      "source": "scripts/rig_tracking/fit_lever_arm_pivot.py",
+      "original_sha256": "703e3d3c63bbf83ec528390c4869e8bafc38986e6ece707ecff74bedb0daf73e",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/fit_lever_arm_pivot.py",
+      "action": "parameterize",
+      "extracted_sha256": "703e3d3c63bbf83ec528390c4869e8bafc38986e6ece707ecff74bedb0daf73e"
+    },
+    {
+      "source": "scripts/rig_tracking/fit_tactile_offset.py",
+      "original_sha256": "6417b98c1f6be26222b759254ad9091132494bf99c95779f56b5fe06c6ed18bf",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/fit_tactile_offset.py",
+      "action": "parameterize",
+      "extracted_sha256": "6417b98c1f6be26222b759254ad9091132494bf99c95779f56b5fe06c6ed18bf"
+    },
+    {
+      "source": "scripts/rig_tracking/geometry_config.py",
+      "original_sha256": "b2698d0a5dd8604cf46cf2b10205bc86e624bccc9514d42889cac0eb52520a8c",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/geometry_config.py",
+      "action": "parameterize",
+      "extracted_sha256": "b2698d0a5dd8604cf46cf2b10205bc86e624bccc9514d42889cac0eb52520a8c"
+    },
+    {
+      "source": "scripts/rig_tracking/intrinsics_lever_arm_probe.py",
+      "original_sha256": "66cd5368e6413751190d388cd7e6974aa682934b19a4676a3e562fc0a1ea1141",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/intrinsics_lever_arm_probe.py",
+      "action": "parameterize",
+      "extracted_sha256": "66cd5368e6413751190d388cd7e6974aa682934b19a4676a3e562fc0a1ea1141"
+    },
+    {
+      "source": "scripts/rig_tracking/joint_pose_fusion.py",
+      "original_sha256": "a2deb23ea002670c7ded5e19a8d3c6c0299d66b8c219ab0946444a43919e5785",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/joint_pose_fusion.py",
+      "action": "parameterize",
+      "extracted_sha256": "a2deb23ea002670c7ded5e19a8d3c6c0299d66b8c219ab0946444a43919e5785"
+    },
+    {
+      "source": "scripts/rig_tracking/marker_placement.py",
+      "original_sha256": "ecd410630a0b7685c817ed9d16dedeaaf98e4fe0ad3cca06c409f3a187f12c4b",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/marker_placement.py",
+      "action": "parameterize",
+      "extracted_sha256": "ecd410630a0b7685c817ed9d16dedeaaf98e4fe0ad3cca06c409f3a187f12c4b"
+    },
+    {
+      "source": "scripts/rig_tracking/multi_cam_preview.py",
+      "original_sha256": "4813a641ac9be7fa45efcbafebf985ca876018d537271c1b4bcecb4c8d91778a",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/multi_cam_preview.py",
+      "action": "parameterize",
+      "extracted_sha256": "4813a641ac9be7fa45efcbafebf985ca876018d537271c1b4bcecb4c8d91778a"
+    },
+    {
+      "source": "scripts/rig_tracking/multi_cam_rig_pose.py",
+      "original_sha256": "5d9b1bc72dd598a0876480948f3d58766a7bb9b76ac4b0ed0d920af45bdefb1e",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/multi_cam_rig_pose.py",
+      "action": "parameterize",
+      "extracted_sha256": "5d9b1bc72dd598a0876480948f3d58766a7bb9b76ac4b0ed0d920af45bdefb1e"
+    },
+    {
+      "source": "scripts/rig_tracking/multi_tag_pnp.py",
+      "original_sha256": "a97a04699cb477cccc8d686e274ab4ea19e59159a60e08907157bea1032ff4be",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/multi_tag_pnp.py",
+      "action": "parameterize",
+      "extracted_sha256": "a97a04699cb477cccc8d686e274ab4ea19e59159a60e08907157bea1032ff4be"
+    },
+    {
+      "source": "scripts/rig_tracking/offline_extrinsic_samples.py",
+      "original_sha256": "19be7a1937c73835f2c19ee57ed7247dbf23547534e9fe8163b5e1e39d048b30",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/offline_extrinsic_samples.py",
+      "action": "parameterize",
+      "extracted_sha256": "848b7e2d6bc1e9265abc29f61d3fda2cf95a436b3e03c8206eddc06dac4d7dd7"
+    },
+    {
+      "source": "scripts/rig_tracking/offline_refusion.py",
+      "original_sha256": "0aabfb2a0efe603f93908e7def4ef1175c30415de9347cbec1bca86d948f8e74",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/offline_refusion.py",
+      "action": "parameterize",
+      "extracted_sha256": "0aabfb2a0efe603f93908e7def4ef1175c30415de9347cbec1bca86d948f8e74"
+    },
+    {
+      "source": "scripts/rig_tracking/offline_tag_diagnostic.py",
+      "original_sha256": "64bba29ea4d4389dbd59e6b20ba29d1e03d293771f3c33cd994996025de854b8",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/offline_tag_diagnostic.py",
+      "action": "parameterize",
+      "extracted_sha256": "64bba29ea4d4389dbd59e6b20ba29d1e03d293771f3c33cd994996025de854b8"
+    },
+    {
+      "source": "scripts/rig_tracking/overlay_rig_tip.py",
+      "original_sha256": "fb544ae327629f70dc3148c5c4ec874cb31a416398ef55a0ec90c6f7a5942ab4",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/overlay_rig_tip.py",
+      "action": "parameterize",
+      "extracted_sha256": "fb544ae327629f70dc3148c5c4ec874cb31a416398ef55a0ec90c6f7a5942ab4"
+    },
+    {
+      "source": "scripts/rig_tracking/phase7_smoothing_comparison.py",
+      "original_sha256": "7a0bd964185906c693b5d3ec6d78fdf55d3c367ba76f6fd6edbfc83eff2e62a4",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/phase7_smoothing_comparison.py",
+      "action": "parameterize",
+      "extracted_sha256": "7a0bd964185906c693b5d3ec6d78fdf55d3c367ba76f6fd6edbfc83eff2e62a4"
+    },
+    {
+      "source": "scripts/rig_tracking/place_object_preview.py",
+      "original_sha256": "e2dabfbfec76c6d47f3a7749470cf398557692f8fc09fe40b872a696ffec0dc1",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/place_object_preview.py",
+      "action": "parameterize",
+      "extracted_sha256": "e2dabfbfec76c6d47f3a7749470cf398557692f8fc09fe40b872a696ffec0dc1"
+    },
+    {
+      "source": "scripts/rig_tracking/pose_graph_extrinsics.py",
+      "original_sha256": "9542d5075d2b6046b14e8b8753dbc06241c0e4b640db64ab59dd56dd4591e0cd",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/pose_graph_extrinsics.py",
+      "action": "parameterize",
+      "extracted_sha256": "9542d5075d2b6046b14e8b8753dbc06241c0e4b640db64ab59dd56dd4591e0cd"
+    },
+    {
+      "source": "scripts/rig_tracking/pose_jitter_breakpoint.py",
+      "original_sha256": "f89915bdd12f89ec389a09a5bdcd36e751d672b52c823fcf90e285ee8a8c6048",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/pose_jitter_breakpoint.py",
+      "action": "parameterize",
+      "extracted_sha256": "f89915bdd12f89ec389a09a5bdcd36e751d672b52c823fcf90e285ee8a8c6048"
+    },
+    {
+      "source": "scripts/rig_tracking/pose_metrics.py",
+      "original_sha256": "c2dbe1f48a9dfb3efab14e5f7f0a344ba5d3c1ab5c0dc13437d81eee53748454",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/pose_metrics.py",
+      "action": "parameterize",
+      "extracted_sha256": "c2dbe1f48a9dfb3efab14e5f7f0a344ba5d3c1ab5c0dc13437d81eee53748454"
+    },
+    {
+      "source": "scripts/rig_tracking/quantify_pose_oscillation.py",
+      "original_sha256": "567c45ed2e8738105e9dbde4f452529fd21cfda7beaed87c4d7e84f1f3ea8759",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/quantify_pose_oscillation.py",
+      "action": "parameterize",
+      "extracted_sha256": "567c45ed2e8738105e9dbde4f452529fd21cfda7beaed87c4d7e84f1f3ea8759"
+    },
+    {
+      "source": "scripts/rig_tracking/refuse_session_poses.py",
+      "original_sha256": "5357863305003828eeda2b5a3f6451b2830f3b1f08aefc87ef97aa5e75716461",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/refuse_session_poses.py",
+      "action": "parameterize",
+      "extracted_sha256": "5357863305003828eeda2b5a3f6451b2830f3b1f08aefc87ef97aa5e75716461"
+    },
+    {
+      "source": "scripts/rig_tracking/revalidate_extrinsics_substitution.py",
+      "original_sha256": "ba62b1ecb36d40fbaa218b9b4acb9adaffab7843df452722846e0f3215ea2d2b",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/revalidate_extrinsics_substitution.py",
+      "action": "parameterize",
+      "extracted_sha256": "ba62b1ecb36d40fbaa218b9b4acb9adaffab7843df452722846e0f3215ea2d2b"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_center_spread.py",
+      "original_sha256": "5fabd1a6a2143a69fe04d7ae7315e598901dd8959e6bc470fbb8a265647e6809",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_center_spread.py",
+      "action": "parameterize",
+      "extracted_sha256": "5fabd1a6a2143a69fe04d7ae7315e598901dd8959e6bc470fbb8a265647e6809"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_fusion.py",
+      "original_sha256": "7b278689b35dad68b0fdc3c04bee3c930970c2c82069b570ecacaa4da183b73e",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_fusion.py",
+      "action": "parameterize",
+      "extracted_sha256": "7b278689b35dad68b0fdc3c04bee3c930970c2c82069b570ecacaa4da183b73e"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_fusion_live.py",
+      "original_sha256": "c87b67d32a4146661defd7b76fc87ed523a54399e1677a4b0d7f376c10447f58",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_fusion_live.py",
+      "action": "parameterize",
+      "extracted_sha256": "af1605bf2b76d9dfd693635a671a2208768869ada5f7d7f99aec25f1503a1b84"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_geometry.py",
+      "original_sha256": "00fdeb8fe85afcbacb891177f4af53e0a25365ebd240d8a647cb10ae12a282a8",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_geometry.py",
+      "action": "parameterize",
+      "extracted_sha256": "00fdeb8fe85afcbacb891177f4af53e0a25365ebd240d8a647cb10ae12a282a8"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_height_audit.py",
+      "original_sha256": "d5dd08b55facad9d5f327dbacd213a667a6d79d5c75079fb11cb1480b469846f",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_height_audit.py",
+      "action": "parameterize",
+      "extracted_sha256": "d5dd08b55facad9d5f327dbacd213a667a6d79d5c75079fb11cb1480b469846f"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_kalman.py",
+      "original_sha256": "137e23fdcd136cd1035b8957c509a5c749b593c5f8dbb4a2a353449e06bf6493",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_kalman.py",
+      "action": "parameterize",
+      "extracted_sha256": "137e23fdcd136cd1035b8957c509a5c749b593c5f8dbb4a2a353449e06bf6493"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_pose.py",
+      "original_sha256": "d76f5a1defd302ba8aca2f7617f411f1cba0cf79a79a794c1b62b1a394a48962",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_pose.py",
+      "action": "parameterize",
+      "extracted_sha256": "d76f5a1defd302ba8aca2f7617f411f1cba0cf79a79a794c1b62b1a394a48962"
+    },
+    {
+      "source": "scripts/rig_tracking/rig_smoother_offline.py",
+      "original_sha256": "be4df7473e8088596f6670bb838cb8513ac756a97b392d66fd04f1c542383d91",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/rig_smoother_offline.py",
+      "action": "parameterize",
+      "extracted_sha256": "be4df7473e8088596f6670bb838cb8513ac756a97b392d66fd04f1c542383d91"
+    },
+    {
+      "source": "scripts/rig_tracking/riser_height_audit.py",
+      "original_sha256": "a4ab8a2ea9daeda850de47df736fe069f76b8a5e709332d7f1e26533db968973",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/riser_height_audit.py",
+      "action": "parameterize",
+      "extracted_sha256": "a4ab8a2ea9daeda850de47df736fe069f76b8a5e709332d7f1e26533db968973"
+    },
+    {
+      "source": "scripts/rig_tracking/savgol_slerp.py",
+      "original_sha256": "56d19e834cd0237977b86343a6d8d8938b27c437efc37c45c8025cf71687e599",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/savgol_slerp.py",
+      "action": "parameterize",
+      "extracted_sha256": "56d19e834cd0237977b86343a6d8d8938b27c437efc37c45c8025cf71687e599"
+    },
+    {
+      "source": "scripts/rig_tracking/se3_kalman.py",
+      "original_sha256": "2c62faeff3e617fed301cef670ea3817efd076cd921893dee8949587081c5054",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/se3_kalman.py",
+      "action": "parameterize",
+      "extracted_sha256": "2c62faeff3e617fed301cef670ea3817efd076cd921893dee8949587081c5054"
+    },
+    {
+      "source": "scripts/rig_tracking/single_tag_pose.py",
+      "original_sha256": "9e62caf1574def71dc45403ef589c56d1c1c532ba2732d6945bfa786557e49f5",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/single_tag_pose.py",
+      "action": "parameterize",
+      "extracted_sha256": "9e62caf1574def71dc45403ef589c56d1c1c532ba2732d6945bfa786557e49f5"
+    },
+    {
+      "source": "scripts/rig_tracking/smooth_session.py",
+      "original_sha256": "88e60facb621dac6eb9e8511daad531cb04581f0612c8d41138623a266a23450",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/smooth_session.py",
+      "action": "parameterize",
+      "extracted_sha256": "88e60facb621dac6eb9e8511daad531cb04581f0612c8d41138623a266a23450"
+    },
+    {
+      "source": "scripts/rig_tracking/tag_ambiguity_diagnostic.py",
+      "original_sha256": "d55420d59e129300b2fa9159cf063d608b2894470a872af3c4baca537e621db8",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/tag_ambiguity_diagnostic.py",
+      "action": "parameterize",
+      "extracted_sha256": "d55420d59e129300b2fa9159cf063d608b2894470a872af3c4baca537e621db8"
+    },
+    {
+      "source": "scripts/rig_tracking/test_analyze_extrinsic_samples.py",
+      "original_sha256": "d76456ddb4aadd971e0562ac509ce9846416e0ededbc85f3ff4989230fbb5281",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_analyze_extrinsic_samples.py",
+      "action": "keep",
+      "extracted_sha256": "d76456ddb4aadd971e0562ac509ce9846416e0ededbc85f3ff4989230fbb5281"
+    },
+    {
+      "source": "scripts/rig_tracking/test_board_extrinsics.py",
+      "original_sha256": "a8f226c4a367bc6efd6d75dcb59912e867e16679a6b01154e0291a3a1382d19a",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_board_extrinsics.py",
+      "action": "keep",
+      "extracted_sha256": "a8f226c4a367bc6efd6d75dcb59912e867e16679a6b01154e0291a3a1382d19a"
+    },
+    {
+      "source": "scripts/rig_tracking/test_cad_geometry.py",
+      "original_sha256": "72c83c2292986733045a4451d6890cca4aad5dda09fac624949249bb09cdc010",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_cad_geometry.py",
+      "action": "keep",
+      "extracted_sha256": "72c83c2292986733045a4451d6890cca4aad5dda09fac624949249bb09cdc010"
+    },
+    {
+      "source": "scripts/rig_tracking/test_check_aim.py",
+      "original_sha256": "f526f4b68938f6557f83e3a34abe5b1514fd5bd9af398d6790b4fd6cd4bc75d5",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_check_aim.py",
+      "action": "keep",
+      "extracted_sha256": "f526f4b68938f6557f83e3a34abe5b1514fd5bd9af398d6790b4fd6cd4bc75d5"
+    },
+    {
+      "source": "scripts/rig_tracking/test_compare_aim.py",
+      "original_sha256": "7632b4f127e65e6b7e6e05a07f3bd83e728d103c1e5a32d8487d7663626ae282",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_compare_aim.py",
+      "action": "keep",
+      "extracted_sha256": "7632b4f127e65e6b7e6e05a07f3bd83e728d103c1e5a32d8487d7663626ae282"
+    },
+    {
+      "source": "scripts/rig_tracking/test_compute_extrinsics.py",
+      "original_sha256": "ffad11f2bf191f5d5dffc4c37cd1186276fbd0c529d0a036e6fd71d8a5c2144f",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_compute_extrinsics.py",
+      "action": "keep",
+      "extracted_sha256": "ffad11f2bf191f5d5dffc4c37cd1186276fbd0c529d0a036e6fd71d8a5c2144f"
+    },
+    {
+      "source": "scripts/rig_tracking/test_contact_review.py",
+      "original_sha256": "2cb244d1f17bc65f4e02a1c0a93a7f0f150bf9d4e178b5698cd87a853d95e059",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_contact_review.py",
+      "action": "keep",
+      "extracted_sha256": "2cb244d1f17bc65f4e02a1c0a93a7f0f150bf9d4e178b5698cd87a853d95e059"
+    },
+    {
+      "source": "scripts/rig_tracking/test_extrinsics_fit.py",
+      "original_sha256": "6eff97b9d5d099c5832ab2ea11f459902644e8ef07f7a300b18824a5502a83c0",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_extrinsics_fit.py",
+      "action": "keep",
+      "extracted_sha256": "6eff97b9d5d099c5832ab2ea11f459902644e8ef07f7a300b18824a5502a83c0"
+    },
+    {
+      "source": "scripts/rig_tracking/test_fit_lever_arm_pivot.py",
+      "original_sha256": "f3bde146a780feea80944fee0af422d674bab2074c8dc5b5fb1aa82d987d6fd6",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_fit_lever_arm_pivot.py",
+      "action": "keep",
+      "extracted_sha256": "f3bde146a780feea80944fee0af422d674bab2074c8dc5b5fb1aa82d987d6fd6"
+    },
+    {
+      "source": "scripts/rig_tracking/test_intrinsics_lever_arm_probe.py",
+      "original_sha256": "fbe2590a52b8bf8317e4156221429b0254ac8f9d89cbd77af80f63d9780ec1e9",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_intrinsics_lever_arm_probe.py",
+      "action": "keep",
+      "extracted_sha256": "fbe2590a52b8bf8317e4156221429b0254ac8f9d89cbd77af80f63d9780ec1e9"
+    },
+    {
+      "source": "scripts/rig_tracking/test_joint_pose_fusion.py",
+      "original_sha256": "a524466f9d0f58d4d69f469145118749d0c4e2901092a1f984f0b01669c13c67",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_joint_pose_fusion.py",
+      "action": "keep",
+      "extracted_sha256": "a524466f9d0f58d4d69f469145118749d0c4e2901092a1f984f0b01669c13c67"
+    },
+    {
+      "source": "scripts/rig_tracking/test_marker_placement.py",
+      "original_sha256": "87ce2bcfb8fb5cde5a349c9b281e4bb9b686b25c54a6538eda3195cd2148eb55",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_marker_placement.py",
+      "action": "keep",
+      "extracted_sha256": "87ce2bcfb8fb5cde5a349c9b281e4bb9b686b25c54a6538eda3195cd2148eb55"
+    },
+    {
+      "source": "scripts/rig_tracking/test_multi_cam_rig_pose.py",
+      "original_sha256": "38d3c624e07ad62d4d8b95de153fd019d7240ba6628b1e20509d5cc0a18b3c6c",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_multi_cam_rig_pose.py",
+      "action": "keep",
+      "extracted_sha256": "38d3c624e07ad62d4d8b95de153fd019d7240ba6628b1e20509d5cc0a18b3c6c"
+    },
+    {
+      "source": "scripts/rig_tracking/test_multi_tag_pnp.py",
+      "original_sha256": "f8137c9549d14eb1489f29e17029a98b061affc99ab02ac54c6171ab0899b2c3",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_multi_tag_pnp.py",
+      "action": "keep",
+      "extracted_sha256": "3d14f7ab73f3101ad3fdb480db8d6f125a84535defeb96676fff1690a2f2ebf5"
+    },
+    {
+      "source": "scripts/rig_tracking/test_offline_extrinsic_samples.py",
+      "original_sha256": "a1ec96874c2ab3e62b6f0b391a0cc31b48ad816c7a81b821b95f6f8f06960e40",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_offline_extrinsic_samples.py",
+      "action": "keep",
+      "extracted_sha256": "a1ec96874c2ab3e62b6f0b391a0cc31b48ad816c7a81b821b95f6f8f06960e40"
+    },
+    {
+      "source": "scripts/rig_tracking/test_offline_refusion.py",
+      "original_sha256": "c3a41148ed423cb9bea4c649fe6cbc40d947db77d0a975c30691c15f480ba32b",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_offline_refusion.py",
+      "action": "keep",
+      "extracted_sha256": "c3a41148ed423cb9bea4c649fe6cbc40d947db77d0a975c30691c15f480ba32b"
+    },
+    {
+      "source": "scripts/rig_tracking/test_offline_tag_diagnostic.py",
+      "original_sha256": "7699f22d1f740d9e2d25ad13834b445cefd5844cbd12a327b7f3a3ef53b4a7a3",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_offline_tag_diagnostic.py",
+      "action": "keep",
+      "extracted_sha256": "7699f22d1f740d9e2d25ad13834b445cefd5844cbd12a327b7f3a3ef53b4a7a3"
+    },
+    {
+      "source": "scripts/rig_tracking/test_place_object_preview.py",
+      "original_sha256": "28f46b8228769ba7bd5229d3d1aab7868692683b7b2b02bf32604714ae43da1e",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_place_object_preview.py",
+      "action": "keep",
+      "extracted_sha256": "28f46b8228769ba7bd5229d3d1aab7868692683b7b2b02bf32604714ae43da1e"
+    },
+    {
+      "source": "scripts/rig_tracking/test_pose_graph_extrinsics.py",
+      "original_sha256": "733d9d3cb5c1775c8ddc8d13d8c8fb0f17670d6c829982b8f2ade39ff3b9c679",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_pose_graph_extrinsics.py",
+      "action": "keep",
+      "extracted_sha256": "733d9d3cb5c1775c8ddc8d13d8c8fb0f17670d6c829982b8f2ade39ff3b9c679"
+    },
+    {
+      "source": "scripts/rig_tracking/test_pose_metrics.py",
+      "original_sha256": "f8229751139e39fadc05d18c3585967768670620b614d7ab70bb1b0fe1d14758",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_pose_metrics.py",
+      "action": "keep",
+      "extracted_sha256": "f8229751139e39fadc05d18c3585967768670620b614d7ab70bb1b0fe1d14758"
+    },
+    {
+      "source": "scripts/rig_tracking/test_refuse_session_poses.py",
+      "original_sha256": "d3db3d1f1e2bcfcb71074405c8b734f31a169ba1f9c328bde48b76c9fdccef77",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_refuse_session_poses.py",
+      "action": "keep",
+      "extracted_sha256": "d3db3d1f1e2bcfcb71074405c8b734f31a169ba1f9c328bde48b76c9fdccef77"
+    },
+    {
+      "source": "scripts/rig_tracking/test_rig_fusion.py",
+      "original_sha256": "68b6b2319b0d930cc5f69bdd1df79bf0f66ebc19fb5968fd05f1de46d6d58d9b",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_rig_fusion.py",
+      "action": "keep",
+      "extracted_sha256": "68b6b2319b0d930cc5f69bdd1df79bf0f66ebc19fb5968fd05f1de46d6d58d9b"
+    },
+    {
+      "source": "scripts/rig_tracking/test_rig_fusion_live.py",
+      "original_sha256": "ee3ef84ba82b14f63fb6ac568fa439377966c74efa44e48ab4f9e2756dc2e951",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_rig_fusion_live.py",
+      "action": "keep",
+      "extracted_sha256": "ee3ef84ba82b14f63fb6ac568fa439377966c74efa44e48ab4f9e2756dc2e951"
+    },
+    {
+      "source": "scripts/rig_tracking/test_rig_geometry.py",
+      "original_sha256": "b339f8369ab9b728125b2e4dcbd02470b728e0b3add9080cefc292c9e9e5dfbb",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_rig_geometry.py",
+      "action": "keep",
+      "extracted_sha256": "4f2e096df63146789a4a5a9ca23bf4148ef8de5dc945007d2889739eda49e410"
+    },
+    {
+      "source": "scripts/rig_tracking/test_rig_kalman.py",
+      "original_sha256": "72f8d55cc71351ab41dd3deef0bd4b95455c1bc81a1016463f9f96dc2d6951f8",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_rig_kalman.py",
+      "action": "keep",
+      "extracted_sha256": "72f8d55cc71351ab41dd3deef0bd4b95455c1bc81a1016463f9f96dc2d6951f8"
+    },
+    {
+      "source": "scripts/rig_tracking/test_rig_smoother_offline.py",
+      "original_sha256": "b31f8ce082975c0fff62dc1de466a1ccd1a1733011d97b7bd1d2c698b194753e",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_rig_smoother_offline.py",
+      "action": "keep",
+      "extracted_sha256": "b31f8ce082975c0fff62dc1de466a1ccd1a1733011d97b7bd1d2c698b194753e"
+    },
+    {
+      "source": "scripts/rig_tracking/test_riser_height_audit.py",
+      "original_sha256": "aa80e1029f5916637da57af8a2e294bb3579d962356f650b78c4f8077668d661",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_riser_height_audit.py",
+      "action": "keep",
+      "extracted_sha256": "aa80e1029f5916637da57af8a2e294bb3579d962356f650b78c4f8077668d661"
+    },
+    {
+      "source": "scripts/rig_tracking/test_savgol_slerp.py",
+      "original_sha256": "7caf4398fd33e6f1c3e60b1a71b81e0b346f32f64ce4119536a4d34cdaa4cbd6",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_savgol_slerp.py",
+      "action": "keep",
+      "extracted_sha256": "7caf4398fd33e6f1c3e60b1a71b81e0b346f32f64ce4119536a4d34cdaa4cbd6"
+    },
+    {
+      "source": "scripts/rig_tracking/test_se3_kalman.py",
+      "original_sha256": "211bdee6172439849b23e2ef727038b1b8ea11e0aa77c11d74b9480f32c47112",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_se3_kalman.py",
+      "action": "keep",
+      "extracted_sha256": "211bdee6172439849b23e2ef727038b1b8ea11e0aa77c11d74b9480f32c47112"
+    },
+    {
+      "source": "scripts/rig_tracking/test_single_tag_pose.py",
+      "original_sha256": "b1109d4f1b9f5500819a33fd48e23cc98b600e8ae0a41b8a80655cb6e51a9f45",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_single_tag_pose.py",
+      "action": "keep",
+      "extracted_sha256": "b1109d4f1b9f5500819a33fd48e23cc98b600e8ae0a41b8a80655cb6e51a9f45"
+    },
+    {
+      "source": "scripts/rig_tracking/test_smooth_session.py",
+      "original_sha256": "34ce7624e6c7ed5375e39f70abf38a16fabb26f7a808cc4fea8a695b95a9905c",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_smooth_session.py",
+      "action": "keep",
+      "extracted_sha256": "34ce7624e6c7ed5375e39f70abf38a16fabb26f7a808cc4fea8a695b95a9905c"
+    },
+    {
+      "source": "scripts/rig_tracking/test_validate_extrinsics_depth.py",
+      "original_sha256": "4fb502b5e2a780150cebcc57befa00df8081d164d930d2c7e6fbb534a3885a85",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_validate_extrinsics_depth.py",
+      "action": "keep",
+      "extracted_sha256": "4fb502b5e2a780150cebcc57befa00df8081d164d930d2c7e6fbb534a3885a85"
+    },
+    {
+      "source": "scripts/rig_tracking/test_view_utils.py",
+      "original_sha256": "97fad40817c1fe94efbfaf6a6b285ebe9fe0301c3ced7c181820172a948ef6ec",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_view_utils.py",
+      "action": "keep",
+      "extracted_sha256": "97fad40817c1fe94efbfaf6a6b285ebe9fe0301c3ced7c181820172a948ef6ec"
+    },
+    {
+      "source": "scripts/rig_tracking/test_workspace_overlap.py",
+      "original_sha256": "a76488416ed83adefa9e6dd9a51d96203189d9bde961c07de219bfca2d71857e",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/test_workspace_overlap.py",
+      "action": "keep",
+      "extracted_sha256": "a76488416ed83adefa9e6dd9a51d96203189d9bde961c07de219bfca2d71857e"
+    },
+    {
+      "source": "scripts/rig_tracking/triangulate_board_check.py",
+      "original_sha256": "da574dd148dec7acdf7fec252e0c87f1a38c192978b046e91ef4222abcab0f56",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/triangulate_board_check.py",
+      "action": "parameterize",
+      "extracted_sha256": "da574dd148dec7acdf7fec252e0c87f1a38c192978b046e91ef4222abcab0f56"
+    },
+    {
+      "source": "scripts/rig_tracking/triangulate_rig_tags.py",
+      "original_sha256": "451de059d017d989d1f63b00af405f9f7fe2c19fc1250727801df51914b2ee52",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/triangulate_rig_tags.py",
+      "action": "parameterize",
+      "extracted_sha256": "451de059d017d989d1f63b00af405f9f7fe2c19fc1250727801df51914b2ee52"
+    },
+    {
+      "source": "scripts/rig_tracking/validate_extrinsics_depth.py",
+      "original_sha256": "cbe09464d7516d15fd04086c905df1d019025616443b3f32b37c3716679f97ff",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/validate_extrinsics_depth.py",
+      "action": "parameterize",
+      "extracted_sha256": "cbe09464d7516d15fd04086c905df1d019025616443b3f32b37c3716679f97ff"
+    },
+    {
+      "source": "scripts/rig_tracking/view_utils.py",
+      "original_sha256": "af877cf958322784d4fb833ea48413d9b45c87911f2589772f66386a7d78fe92",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/view_utils.py",
+      "action": "parameterize",
+      "extracted_sha256": "af877cf958322784d4fb833ea48413d9b45c87911f2589772f66386a7d78fe92"
+    },
+    {
+      "source": "scripts/rig_tracking/visualize_pivot_scene.py",
+      "original_sha256": "967e4e2023d2f0954de2e6f38663fd3002977518adaf288c7f154c9c8ac8d820",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/visualize_pivot_scene.py",
+      "action": "parameterize",
+      "extracted_sha256": "967e4e2023d2f0954de2e6f38663fd3002977518adaf288c7f154c9c8ac8d820"
+    },
+    {
+      "source": "scripts/rig_tracking/workspace_overlap.py",
+      "original_sha256": "afd314ac8c0bb55178056443be68d7b43e3fc7ae2b73f68491e46ee3a4212e63",
+      "destination": "src/pokertrace/_pipeline/scripts/rig_tracking/workspace_overlap.py",
+      "action": "parameterize",
+      "extracted_sha256": "afd314ac8c0bb55178056443be68d7b43e3fc7ae2b73f68491e46ee3a4212e63"
+    },
+    {
+      "source": "scripts/scene_mesh/alignment_check.py",
+      "original_sha256": "3ff63d3a3b204246591fab4c72d0d0e28d21a567ab51fa3b14b34b7c690635d5",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/alignment_check.py",
+      "action": "parameterize",
+      "extracted_sha256": "3ff63d3a3b204246591fab4c72d0d0e28d21a567ab51fa3b14b34b7c690635d5"
+    },
+    {
+      "source": "scripts/scene_mesh/board_pose.py",
+      "original_sha256": "98279815ddacb7a8882e7212f0a590a7c01743541522e816dd186a29f6a60abc",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/board_pose.py",
+      "action": "parameterize",
+      "extracted_sha256": "98279815ddacb7a8882e7212f0a590a7c01743541522e816dd186a29f6a60abc"
+    },
+    {
+      "source": "scripts/scene_mesh/check_registration_flip.py",
+      "original_sha256": "a090f521a63fb85c153b61f4042b0e461afa1a6099d4e22d9ffd559ed67f764d",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/check_registration_flip.py",
+      "action": "parameterize",
+      "extracted_sha256": "a090f521a63fb85c153b61f4042b0e461afa1a6099d4e22d9ffd559ed67f764d"
+    },
+    {
+      "source": "scripts/scene_mesh/complete_bottom.py",
+      "original_sha256": "23954e270cf5988d19ece2fb8b2c0581ad5b7329797cc2ee435d425c78865b90",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/complete_bottom.py",
+      "action": "parameterize",
+      "extracted_sha256": "23954e270cf5988d19ece2fb8b2c0581ad5b7329797cc2ee435d425c78865b90"
+    },
+    {
+      "source": "scripts/scene_mesh/contact_validation.py",
+      "original_sha256": "6e73e62d4ab76d79c862398c32adcebc3ab21829158a0702de5b30acdd11563b",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/contact_validation.py",
+      "action": "parameterize",
+      "extracted_sha256": "6e73e62d4ab76d79c862398c32adcebc3ab21829158a0702de5b30acdd11563b"
+    },
+    {
+      "source": "scripts/scene_mesh/detect_board_corners_3d.py",
+      "original_sha256": "5b5b9e394cf409310ab17a30b26f77a0d226b83b7a69f40a8950154f39b47df9",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/detect_board_corners_3d.py",
+      "action": "parameterize",
+      "extracted_sha256": "5b5b9e394cf409310ab17a30b26f77a0d226b83b7a69f40a8950154f39b47df9"
+    },
+    {
+      "source": "scripts/scene_mesh/export_mesh_frame_template.py",
+      "original_sha256": "246626a134d50868ae36e2d9ddc3a084b4108d39f8f9a99864dfa10df4965908",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/export_mesh_frame_template.py",
+      "action": "parameterize",
+      "extracted_sha256": "246626a134d50868ae36e2d9ddc3a084b4108d39f8f9a99864dfa10df4965908"
+    },
+    {
+      "source": "scripts/scene_mesh/fuse_segmentation.py",
+      "original_sha256": "078cbb4da9098946d4afbdf8a550400a3a399ac29710a31c751bc84647bfcf5a",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/fuse_segmentation.py",
+      "action": "parameterize",
+      "extracted_sha256": "078cbb4da9098946d4afbdf8a550400a3a399ac29710a31c751bc84647bfcf5a"
+    },
+    {
+      "source": "scripts/scene_mesh/grid_pose.py",
+      "original_sha256": "4916a2ec30a22e5eae1a16ed98dc532f9b0fbd5d334e62cdd05edd4cd1513fda",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/grid_pose.py",
+      "action": "parameterize",
+      "extracted_sha256": "4916a2ec30a22e5eae1a16ed98dc532f9b0fbd5d334e62cdd05edd4cd1513fda"
+    },
+    {
+      "source": "scripts/scene_mesh/locate_object_center.py",
+      "original_sha256": "935c6788343844d7cdba9e7f33ead03e4d26af1275c70838cf888d8fb69fa52c",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/locate_object_center.py",
+      "action": "parameterize",
+      "extracted_sha256": "935c6788343844d7cdba9e7f33ead03e4d26af1275c70838cf888d8fb69fa52c"
+    },
+    {
+      "source": "scripts/scene_mesh/mark_anchor_region.py",
+      "original_sha256": "36adad862cb935e35627209b808d33470f3cf140296cab00da32b8eb09515731",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/mark_anchor_region.py",
+      "action": "parameterize",
+      "extracted_sha256": "36adad862cb935e35627209b808d33470f3cf140296cab00da32b8eb09515731"
+    },
+    {
+      "source": "scripts/scene_mesh/mesh_align.py",
+      "original_sha256": "646e60219dd8d5373221dff0c9746b4539a60efe30fd4d8c565557734238ec0f",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/mesh_align.py",
+      "action": "parameterize",
+      "extracted_sha256": "646e60219dd8d5373221dff0c9746b4539a60efe30fd4d8c565557734238ec0f"
+    },
+    {
+      "source": "scripts/scene_mesh/mesh_scene.py",
+      "original_sha256": "568dd81fc19422622002f7f8ef8dae4a1d1f79f5095160e5e9b51bbe407378d3",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/mesh_scene.py",
+      "action": "parameterize",
+      "extracted_sha256": "568dd81fc19422622002f7f8ef8dae4a1d1f79f5095160e5e9b51bbe407378d3"
+    },
+    {
+      "source": "scripts/scene_mesh/pick_board_corners.py",
+      "original_sha256": "9d4f12c923ecd8433656e355dfcb768f0e28571309ab06ba2287e84da63cae20",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/pick_board_corners.py",
+      "action": "parameterize",
+      "extracted_sha256": "9d4f12c923ecd8433656e355dfcb768f0e28571309ab06ba2287e84da63cae20"
+    },
+    {
+      "source": "scripts/scene_mesh/pick_board_corners_2d.py",
+      "original_sha256": "f680ff5ec90861fa6c1e44dabb1d1672330731befd5c856bbf333fd1f60c99b2",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/pick_board_corners_2d.py",
+      "action": "parameterize",
+      "extracted_sha256": "f680ff5ec90861fa6c1e44dabb1d1672330731befd5c856bbf333fd1f60c99b2"
+    },
+    {
+      "source": "scripts/scene_mesh/preview_scan.py",
+      "original_sha256": "6ef1f3415adbd95399c0456b0f07c0954b3ed8c4ba5a793fccabc6f9e311b1ee",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/preview_scan.py",
+      "action": "parameterize",
+      "extracted_sha256": "6ef1f3415adbd95399c0456b0f07c0954b3ed8c4ba5a793fccabc6f9e311b1ee"
+    },
+    {
+      "source": "scripts/scene_mesh/registration_validation.py",
+      "original_sha256": "78ea844fc61cff55ad7a67d9c9902ac839fa8ba573769d6da8ddca7493afac85",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/registration_validation.py",
+      "action": "parameterize",
+      "extracted_sha256": "78ea844fc61cff55ad7a67d9c9902ac839fa8ba573769d6da8ddca7493afac85"
+    },
+    {
+      "source": "scripts/scene_mesh/render_anchor_region_profile.py",
+      "original_sha256": "f78cbc14980b747fce30219daa32174eb296bf5aecebc08e3ef25777ef50b2e8",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/render_anchor_region_profile.py",
+      "action": "parameterize",
+      "extracted_sha256": "f78cbc14980b747fce30219daa32174eb296bf5aecebc08e3ef25777ef50b2e8"
+    },
+    {
+      "source": "scripts/scene_mesh/sam2_multiview_segment.py",
+      "original_sha256": "be888ddea74a5ef3b5b785f838a780f2ccb063624715d8fec5af1b45cc883860",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/sam2_multiview_segment.py",
+      "action": "parameterize",
+      "extracted_sha256": "441e3573bf16aa521a027ac51977d62db7f74360fc27985e90b70ceb81236833"
+    },
+    {
+      "source": "scripts/scene_mesh/sam2_worker.py",
+      "original_sha256": "01a9a4311600dcdb0847a4de3501f1f09c91db662089e4fc77d1c345adfda506",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/sam2_worker.py",
+      "action": "parameterize",
+      "extracted_sha256": "01a9a4311600dcdb0847a4de3501f1f09c91db662089e4fc77d1c345adfda506"
+    },
+    {
+      "source": "scripts/scene_mesh/segment_plush.py",
+      "original_sha256": "637fe9ad5e42f2ff998af4572a3885b23a4f8ea2e29932b4b946df91caacee22",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/segment_plush.py",
+      "action": "parameterize",
+      "extracted_sha256": "637fe9ad5e42f2ff998af4572a3885b23a4f8ea2e29932b4b946df91caacee22"
+    },
+    {
+      "source": "scripts/scene_mesh/test_alignment_check.py",
+      "original_sha256": "62c873eaeb708a0c4409e4f70bb1e8654b73b49454d19f470b9daa5e6eacc264",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_alignment_check.py",
+      "action": "keep",
+      "extracted_sha256": "62c873eaeb708a0c4409e4f70bb1e8654b73b49454d19f470b9daa5e6eacc264"
+    },
+    {
+      "source": "scripts/scene_mesh/test_board_pose.py",
+      "original_sha256": "c4478ec85a0c128e98156794801045f91e013588b392fafd5ca05087a43c17a9",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_board_pose.py",
+      "action": "keep",
+      "extracted_sha256": "c4478ec85a0c128e98156794801045f91e013588b392fafd5ca05087a43c17a9"
+    },
+    {
+      "source": "scripts/scene_mesh/test_check_registration_flip.py",
+      "original_sha256": "859d4a7daf69b0a9566d877da2e2bd7bc790aa3aba875d1389eda050fc96710f",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_check_registration_flip.py",
+      "action": "keep",
+      "extracted_sha256": "859d4a7daf69b0a9566d877da2e2bd7bc790aa3aba875d1389eda050fc96710f"
+    },
+    {
+      "source": "scripts/scene_mesh/test_complete_bottom.py",
+      "original_sha256": "96bd1cbc4e8d5284b305fcd72b4073ad1982124dfdcac6451258c2d04592d96b",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_complete_bottom.py",
+      "action": "keep",
+      "extracted_sha256": "96bd1cbc4e8d5284b305fcd72b4073ad1982124dfdcac6451258c2d04592d96b"
+    },
+    {
+      "source": "scripts/scene_mesh/test_contact_validation.py",
+      "original_sha256": "aa3a36de6acfe73adbc673c21f869e26f608d79a85f60d5cf3a582a5141d9d0c",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_contact_validation.py",
+      "action": "keep",
+      "extracted_sha256": "aa3a36de6acfe73adbc673c21f869e26f608d79a85f60d5cf3a582a5141d9d0c"
+    },
+    {
+      "source": "scripts/scene_mesh/test_detect_board_corners_3d.py",
+      "original_sha256": "3d57b24dc9a452b030d9dc7bf7cfdcdf6c2dee9805d288c4739114a37e50ea80",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_detect_board_corners_3d.py",
+      "action": "keep",
+      "extracted_sha256": "3d57b24dc9a452b030d9dc7bf7cfdcdf6c2dee9805d288c4739114a37e50ea80"
+    },
+    {
+      "source": "scripts/scene_mesh/test_export_mesh_frame_template.py",
+      "original_sha256": "bd0e9c5f8e6177f7f1368620f86ca5213894b0bb8860ffa43815f92d4e3be26c",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_export_mesh_frame_template.py",
+      "action": "keep",
+      "extracted_sha256": "bd0e9c5f8e6177f7f1368620f86ca5213894b0bb8860ffa43815f92d4e3be26c"
+    },
+    {
+      "source": "scripts/scene_mesh/test_fuse_segmentation.py",
+      "original_sha256": "1dedb1ddf254359a714a1d29e055ad91470cc044b4aaa79828d75e6bda6b8e76",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_fuse_segmentation.py",
+      "action": "keep",
+      "extracted_sha256": "1dedb1ddf254359a714a1d29e055ad91470cc044b4aaa79828d75e6bda6b8e76"
+    },
+    {
+      "source": "scripts/scene_mesh/test_grid_pose.py",
+      "original_sha256": "45145c731a084f501a13b37b12cd4efbd93f500a4a79cc0a98fad973bc147dff",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_grid_pose.py",
+      "action": "keep",
+      "extracted_sha256": "45145c731a084f501a13b37b12cd4efbd93f500a4a79cc0a98fad973bc147dff"
+    },
+    {
+      "source": "scripts/scene_mesh/test_locate_object_center.py",
+      "original_sha256": "343c1e7d9409cc7e4dd65040b7464e38473335d422abe0ecbe0cae0ee713ef0a",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_locate_object_center.py",
+      "action": "keep",
+      "extracted_sha256": "343c1e7d9409cc7e4dd65040b7464e38473335d422abe0ecbe0cae0ee713ef0a"
+    },
+    {
+      "source": "scripts/scene_mesh/test_mark_anchor_region.py",
+      "original_sha256": "749d70a816c858b8467baf2c9451748235a20852456d7d7c3f3eed82ea8161d7",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_mark_anchor_region.py",
+      "action": "keep",
+      "extracted_sha256": "749d70a816c858b8467baf2c9451748235a20852456d7d7c3f3eed82ea8161d7"
+    },
+    {
+      "source": "scripts/scene_mesh/test_mesh_align.py",
+      "original_sha256": "02552779f85ee4c97d32a3bfc000c57724994b594049f3f09239762de5283d4a",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_mesh_align.py",
+      "action": "keep",
+      "extracted_sha256": "02552779f85ee4c97d32a3bfc000c57724994b594049f3f09239762de5283d4a"
+    },
+    {
+      "source": "scripts/scene_mesh/test_mesh_scene.py",
+      "original_sha256": "6413c12f03a24640a3026a6b87e9210f361f1339554842b5b180d8dd73ac371b",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_mesh_scene.py",
+      "action": "keep",
+      "extracted_sha256": "d05bb92fafec9302dd3e493c773cf35195f7bf7ef594c19fb7b53479640e27c6"
+    },
+    {
+      "source": "scripts/scene_mesh/test_pick_board_corners.py",
+      "original_sha256": "d96d6f49b456b4bf1ae35f00af369792adaf2bc051e3c147483c4c0a0bca38e1",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_pick_board_corners.py",
+      "action": "keep",
+      "extracted_sha256": "d96d6f49b456b4bf1ae35f00af369792adaf2bc051e3c147483c4c0a0bca38e1"
+    },
+    {
+      "source": "scripts/scene_mesh/test_preview_scan.py",
+      "original_sha256": "76346077baa0a7843b7ad25ae228a97b272bbd753305d5422e419b921b4b1d6e",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_preview_scan.py",
+      "action": "keep",
+      "extracted_sha256": "76346077baa0a7843b7ad25ae228a97b272bbd753305d5422e419b921b4b1d6e"
+    },
+    {
+      "source": "scripts/scene_mesh/test_registration_validation.py",
+      "original_sha256": "7371f7d2fce35ed1194719f6b1af05f715c0239d5d29ed0c3cf5efc64d41d7d9",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_registration_validation.py",
+      "action": "keep",
+      "extracted_sha256": "7371f7d2fce35ed1194719f6b1af05f715c0239d5d29ed0c3cf5efc64d41d7d9"
+    },
+    {
+      "source": "scripts/scene_mesh/test_segment_plush.py",
+      "original_sha256": "e63d0995ec57d018fcd6d5e6545213d85b7d1e65546c74c69e52bada70719257",
+      "destination": "src/pokertrace/_pipeline/scripts/scene_mesh/test_segment_plush.py",
+      "action": "keep",
+      "extracted_sha256": "e63d0995ec57d018fcd6d5e6545213d85b7d1e65546c74c69e52bada70719257"
+    },
+    {
+      "source": "scripts/sparse_tracking/build_package.py",
+      "original_sha256": "d797b5c20a8d9a08c85a0b4fe91fe636cb3c660cea690a1d041fe573637a1d26",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/build_package.py",
+      "action": "parameterize",
+      "extracted_sha256": "fab17cd12f2c6174769f9cb07c6c10c8ec8057506c15f0930a14258ac3690d13"
+    },
+    {
+      "source": "scripts/sparse_tracking/correct_pose_delivery.py",
+      "original_sha256": "d41c6f9589253b23282810e8c7731b81e684de7a74d14c6bf9e746ca797d74db",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/correct_pose_delivery.py",
+      "action": "parameterize",
+      "extracted_sha256": "d41c6f9589253b23282810e8c7731b81e684de7a74d14c6bf9e746ca797d74db"
+    },
+    {
+      "source": "scripts/sparse_tracking/project_candidates.py",
+      "original_sha256": "29abb4249e990c5e4e83aaeaab363f0c0a225f848f666b918586cd0c3b04b2dd",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/project_candidates.py",
+      "action": "parameterize",
+      "extracted_sha256": "d2ca5c14e45c64a2b93af2d7916889a8fe3ba490b47d4d0c688a1a058c3a770c"
+    },
+    {
+      "source": "scripts/sparse_tracking/render_overlays.py",
+      "original_sha256": "5ea4973077d36a0d05aeb3311f66fe546d5098e38a37f719b5b4abd5c6c411a9",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/render_overlays.py",
+      "action": "parameterize",
+      "extracted_sha256": "5ea4973077d36a0d05aeb3311f66fe546d5098e38a37f719b5b4abd5c6c411a9"
+    },
+    {
+      "source": "scripts/sparse_tracking/retriangulate_tracks.py",
+      "original_sha256": "15f3995e2963ce8020a666013b752abf2033d808d4bb1dd9a08e25066181584d",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/retriangulate_tracks.py",
+      "action": "parameterize",
+      "extracted_sha256": "15f3995e2963ce8020a666013b752abf2033d808d4bb1dd9a08e25066181584d"
+    },
+    {
+      "source": "scripts/sparse_tracking/run_cotracker.py",
+      "original_sha256": "186d657c07cd5d0b6b7d8ce61cd6a772d280550b4b29e6e9a46a4685e1d84657",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/run_cotracker.py",
+      "action": "parameterize",
+      "extracted_sha256": "1c323391238440d685f7870775ed0c4f89103f1763e1607c052b96b53466987e"
+    },
+    {
+      "source": "scripts/sparse_tracking/sample_candidates.py",
+      "original_sha256": "428905be4cd438802e046c5f0daab43ecbe45cbf279381ee897fcaf13e581285",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/sample_candidates.py",
+      "action": "parameterize",
+      "extracted_sha256": "428905be4cd438802e046c5f0daab43ecbe45cbf279381ee897fcaf13e581285"
+    },
+    {
+      "source": "scripts/sparse_tracking/score_motion.py",
+      "original_sha256": "fef591f06519d1780c2d270dc2eff78c11fbf4e30553b25abdcc9a4b50ba2d30",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/score_motion.py",
+      "action": "parameterize",
+      "extracted_sha256": "fef591f06519d1780c2d270dc2eff78c11fbf4e30553b25abdcc9a4b50ba2d30"
+    },
+    {
+      "source": "scripts/sparse_tracking/select_final_points.py",
+      "original_sha256": "d3b74233249ec8896a4be41844ed278faea3326823f3f33ee66734e2cb793e4f",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/select_final_points.py",
+      "action": "parameterize",
+      "extracted_sha256": "d3b74233249ec8896a4be41844ed278faea3326823f3f33ee66734e2cb793e4f"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_build_package.py",
+      "original_sha256": "031908ffdc58170334aac34771657641f5b02bb35818b3b253d8eb565570d5bd",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_build_package.py",
+      "action": "keep",
+      "extracted_sha256": "6d16c637d9d3cce9206c858bd655a7b317599cca43fe5630b41b1a8433c29d0a"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_correct_pose_delivery.py",
+      "original_sha256": "28fa61fad79cff0c1b87a372d3e09c9864f9c7d3979ac448c98a0377df8b6bda",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_correct_pose_delivery.py",
+      "action": "keep",
+      "extracted_sha256": "28fa61fad79cff0c1b87a372d3e09c9864f9c7d3979ac448c98a0377df8b6bda"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_project_candidates.py",
+      "original_sha256": "ee2c830f12a67e22865a502f676d3765125cf85ab2a43cf86caa946fb31e968b",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_project_candidates.py",
+      "action": "keep",
+      "extracted_sha256": "ee2c830f12a67e22865a502f676d3765125cf85ab2a43cf86caa946fb31e968b"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_render_overlays.py",
+      "original_sha256": "b6dbaee3b51ecb86dbdcbf8da31f15da4af17b8d788d0f73497d959a60120428",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_render_overlays.py",
+      "action": "keep",
+      "extracted_sha256": "b6dbaee3b51ecb86dbdcbf8da31f15da4af17b8d788d0f73497d959a60120428"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_run_cotracker.py",
+      "original_sha256": "08b5d0be5a66eab7083f034a47d733a7665670e5bb7c4348f1839e9fafd3a9ff",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_run_cotracker.py",
+      "action": "keep",
+      "extracted_sha256": "08b5d0be5a66eab7083f034a47d733a7665670e5bb7c4348f1839e9fafd3a9ff"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_sample_candidates.py",
+      "original_sha256": "18de11539b1415862c1944dbe8b829b40b821b785525ae0715bff851f378923c",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_sample_candidates.py",
+      "action": "keep",
+      "extracted_sha256": "18de11539b1415862c1944dbe8b829b40b821b785525ae0715bff851f378923c"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_score_motion.py",
+      "original_sha256": "36bbecb13d6343cf6a32c98198e60f72905ce30fd2742565c584167b9b9d0a64",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_score_motion.py",
+      "action": "keep",
+      "extracted_sha256": "36bbecb13d6343cf6a32c98198e60f72905ce30fd2742565c584167b9b9d0a64"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_select_final_points.py",
+      "original_sha256": "7bed3c10af6086f131d42d789e8ac4c0b7b6486ab3546c51f2f8c53ff18cf625",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_select_final_points.py",
+      "action": "keep",
+      "extracted_sha256": "7bed3c10af6086f131d42d789e8ac4c0b7b6486ab3546c51f2f8c53ff18cf625"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_triangulate_and_validate.py",
+      "original_sha256": "6a4682621ad8deb2db738e4837ebdf452e4799a71ede72e5b8cd75ac4f699f95",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_triangulate_and_validate.py",
+      "action": "keep",
+      "extracted_sha256": "6a4682621ad8deb2db738e4837ebdf452e4799a71ede72e5b8cd75ac4f699f95"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_validate_tracks.py",
+      "original_sha256": "1ada7dc6d57f2b6e74e3e0bc656d50b9ff5d430476288ecd3ba827317a5b0b73",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_validate_tracks.py",
+      "action": "keep",
+      "extracted_sha256": "1ada7dc6d57f2b6e74e3e0bc656d50b9ff5d430476288ecd3ba827317a5b0b73"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_verify_exposure_frame.py",
+      "original_sha256": "832db4421c734b60a464c2e112a1c914d5a104cc3c74500e926a620073d55683",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_verify_exposure_frame.py",
+      "action": "keep",
+      "extracted_sha256": "832db4421c734b60a464c2e112a1c914d5a104cc3c74500e926a620073d55683"
+    },
+    {
+      "source": "scripts/sparse_tracking/test_visualize_step4_markup_threejs.py",
+      "original_sha256": "7a564bd7af8bc88f473ef5c444a3a459c78ea8c0dd6abb8eea40c6fe8fc12642",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/test_visualize_step4_markup_threejs.py",
+      "action": "keep",
+      "extracted_sha256": "7a564bd7af8bc88f473ef5c444a3a459c78ea8c0dd6abb8eea40c6fe8fc12642"
+    },
+    {
+      "source": "scripts/sparse_tracking/triangulate_and_validate.py",
+      "original_sha256": "c92a24175d3393b7607861935af908e5508e5fc845a641f68206eaa52dfb71eb",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/triangulate_and_validate.py",
+      "action": "parameterize",
+      "extracted_sha256": "c92a24175d3393b7607861935af908e5508e5fc845a641f68206eaa52dfb71eb"
+    },
+    {
+      "source": "scripts/sparse_tracking/validate_tracks.py",
+      "original_sha256": "f19c8d94b4f806cd0d5fce6756835a66f187f2342a7643162004d3bcacadc26c",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/validate_tracks.py",
+      "action": "parameterize",
+      "extracted_sha256": "f19c8d94b4f806cd0d5fce6756835a66f187f2342a7643162004d3bcacadc26c"
+    },
+    {
+      "source": "scripts/sparse_tracking/verify_package.py",
+      "original_sha256": "91ba4448e866209fd0fca86963860a82d94b6d24928497304f05afa787cdef03",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/verify_package.py",
+      "action": "parameterize",
+      "extracted_sha256": "bf94f8674c2bdfa913c57cb066994029a7bf7e6fffbe358d99612afea99089ad"
+    },
+    {
+      "source": "scripts/sparse_tracking/visualize_step4_markup_threejs.py",
+      "original_sha256": "8ee8c4d7414b6e1685cd4134bed11e68934f2e3b77a6ec5c9e6f448ef3c3b5f6",
+      "destination": "src/pokertrace/_pipeline/scripts/sparse_tracking/visualize_step4_markup_threejs.py",
+      "action": "parameterize",
+      "extracted_sha256": "8ee8c4d7414b6e1685cd4134bed11e68934f2e3b77a6ec5c9e6f448ef3c3b5f6"
+    },
+    {
+      "source": "scripts/tactile_sensor/baseline_stats.py",
+      "original_sha256": "f07831ff41603690325097b1cb19a68e7146b438c03bbbe761bd2956d52a894a",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/baseline_stats.py",
+      "action": "parameterize",
+      "extracted_sha256": "f07831ff41603690325097b1cb19a68e7146b438c03bbbe761bd2956d52a894a"
+    },
+    {
+      "source": "scripts/tactile_sensor/log_baseline.py",
+      "original_sha256": "30f38c18fec6bc54e2983eecfd2282591d9759d0ae8ad3c50f7e1e35b6be93c2",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/log_baseline.py",
+      "action": "parameterize",
+      "extracted_sha256": "30f38c18fec6bc54e2983eecfd2282591d9759d0ae8ad3c50f7e1e35b6be93c2"
+    },
+    {
+      "source": "scripts/tactile_sensor/record_tactile.py",
+      "original_sha256": "01e875fa4cc055e41e1c42cca435b3557ab2d7e9ea7846b10aab1fc04cff50b2",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/record_tactile.py",
+      "action": "parameterize",
+      "extracted_sha256": "01e875fa4cc055e41e1c42cca435b3557ab2d7e9ea7846b10aab1fc04cff50b2"
+    },
+    {
+      "source": "scripts/tactile_sensor/run_tactile.sh",
+      "original_sha256": "4bc48a30f87e7b67de0721099d920c1efdc860d2b02e0068957b2a0c4cefa7d1",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/run_tactile.sh",
+      "action": "parameterize",
+      "extracted_sha256": "5eef638d19faae31a26b4129beeb8568dffae686ebd973515c59c0a8bb11ed3f"
+    },
+    {
+      "source": "scripts/tactile_sensor/sensor_parser.py",
+      "original_sha256": "2a989f905d7c9781ac4f1a48842c89ddbcee62b51dd072fab09788714356d2ad",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/sensor_parser.py",
+      "action": "parameterize",
+      "extracted_sha256": "2a989f905d7c9781ac4f1a48842c89ddbcee62b51dd072fab09788714356d2ad"
+    },
+    {
+      "source": "scripts/tactile_sensor/tactile_recorder.py",
+      "original_sha256": "630da8c3338f920d0d075a0b7e21d579edf77bb9f189f1f87479ddf1614a4471",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/tactile_recorder.py",
+      "action": "parameterize",
+      "extracted_sha256": "630da8c3338f920d0d075a0b7e21d579edf77bb9f189f1f87479ddf1614a4471"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_baseline_stats.py",
+      "original_sha256": "f6fbf3f30af0c45df03f3f4181071c8b715de956dbbf1286950f6935da969775",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_baseline_stats.py",
+      "action": "keep",
+      "extracted_sha256": "f6fbf3f30af0c45df03f3f4181071c8b715de956dbbf1286950f6935da969775"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_run_tactile_log_path.sh",
+      "original_sha256": "56c7d38a150629e7e02416c9b76e45ce5e8921755a931b8ea12eed4c7b1f66a9",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_run_tactile_log_path.sh",
+      "action": "keep",
+      "extracted_sha256": "56c7d38a150629e7e02416c9b76e45ce5e8921755a931b8ea12eed4c7b1f66a9"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_run_tactile_restart.sh",
+      "original_sha256": "0164536b0ebe6401cc122ad995253d434702a7d3e65fae643758b064db4e261e",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_run_tactile_restart.sh",
+      "action": "keep",
+      "extracted_sha256": "0164536b0ebe6401cc122ad995253d434702a7d3e65fae643758b064db4e261e"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_sensor_parser.py",
+      "original_sha256": "2072e0522fb7bf0f834f7c88440abf501bc614dcafd10029f88abcc122d76789",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_sensor_parser.py",
+      "action": "keep",
+      "extracted_sha256": "2072e0522fb7bf0f834f7c88440abf501bc614dcafd10029f88abcc122d76789"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_tactile_recorder.py",
+      "original_sha256": "04a0caaa60ea855e02950d084b32f1300ae79db03c264f5fb0218fb96633a007",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_tactile_recorder.py",
+      "action": "keep",
+      "extracted_sha256": "04a0caaa60ea855e02950d084b32f1300ae79db03c264f5fb0218fb96633a007"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_watch_peak.py",
+      "original_sha256": "8542a8581790b21f371667ec05c823687b863967d467187c8d70de20feb3f154",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_watch_peak.py",
+      "action": "keep",
+      "extracted_sha256": "8542a8581790b21f371667ec05c823687b863967d467187c8d70de20feb3f154"
+    },
+    {
+      "source": "scripts/tactile_sensor/test_xela_bridge_node.py",
+      "original_sha256": "86124d9b7b3009fc36ad587842362001d66a23f761bbfe5248114988800e4264",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/test_xela_bridge_node.py",
+      "action": "keep",
+      "extracted_sha256": "86124d9b7b3009fc36ad587842362001d66a23f761bbfe5248114988800e4264"
+    },
+    {
+      "source": "scripts/tactile_sensor/watch_peak.py",
+      "original_sha256": "27d028baf84c80d9c65616ec0857610bd2567f6481749f6344b3453b1e4de379",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/watch_peak.py",
+      "action": "parameterize",
+      "extracted_sha256": "27d028baf84c80d9c65616ec0857610bd2567f6481749f6344b3453b1e4de379"
+    },
+    {
+      "source": "scripts/tactile_sensor/xela_bridge_node.py",
+      "original_sha256": "b6802bf4a3f20b8a3130adccb39eefae19c25e513cc62385948ec2e8b6afb0ae",
+      "destination": "src/pokertrace/_pipeline/scripts/tactile_sensor/xela_bridge_node.py",
+      "action": "parameterize",
+      "extracted_sha256": "b6802bf4a3f20b8a3130adccb39eefae19c25e513cc62385948ec2e8b6afb0ae"
+    },
+    {
+      "source": "src/multi_camera_package/CMakeLists.txt",
+      "original_sha256": "adfd3373dc738585b52a16ef6e89054dd4f2c103ce842759c50d3dccf7eb1998",
+      "destination": "ros/multi_camera_package/CMakeLists.txt",
+      "action": "parameterize",
+      "extracted_sha256": "adfd3373dc738585b52a16ef6e89054dd4f2c103ce842759c50d3dccf7eb1998"
+    },
+    {
+      "source": "src/multi_camera_package/launch/camera1.launch",
+      "original_sha256": "db52cb44773567c347ba95925fe214c1a8db082e661b9f20c1f14aecdaa7545c",
+      "destination": "ros/multi_camera_package/launch/camera1.launch",
+      "action": "parameterize",
+      "extracted_sha256": "3f6f75c9ad7364e90f7d753f235a8ea01ff9d33983755afbf2fa044d62a8c6fe"
+    },
+    {
+      "source": "src/multi_camera_package/launch/multi_camera.launch",
+      "original_sha256": "b8b9cdfb951c98d103f1484ada2b746c22f2633476e9d4fb7ba7cb3a9525f5b5",
+      "destination": "ros/multi_camera_package/launch/multi_camera.launch",
+      "action": "parameterize",
+      "extracted_sha256": "4694b30dd629f3b78769d6adad956881bfb56dcfde3ca0e434a4d5f9a5f02fe8"
+    },
+    {
+      "source": "src/multi_camera_package/launch/rs_multiple_devices_custom.launch",
+      "original_sha256": "295583ed1297420f1eb1e1285347b94ada01abe55c5fb2daf4120fe1e26b64ad",
+      "destination": "ros/multi_camera_package/launch/rs_multiple_devices_custom.launch",
+      "action": "parameterize",
+      "extracted_sha256": "295583ed1297420f1eb1e1285347b94ada01abe55c5fb2daf4120fe1e26b64ad"
+    },
+    {
+      "source": "src/multi_camera_package/package.xml",
+      "original_sha256": "d4512bf2504a9dcc8ee8f6bfdb0cbb3d84e49ee80ed1d1373402e44e55a446d7",
+      "destination": "ros/multi_camera_package/package.xml",
+      "action": "parameterize",
+      "extracted_sha256": "20d56a166ec282ab628088df82ee936cc607e0c1d25651ba1f88c5a1e5cc0d20"
+    },
+    {
+      "source": "src/xela_msgs/CMakeLists.txt",
+      "original_sha256": "bcc324d382a8850186a52ae6613e390952cf0f27ab4330011fc109b29354adb2",
+      "destination": "ros/xela_msgs/CMakeLists.txt",
+      "action": "parameterize",
+      "extracted_sha256": "bcc324d382a8850186a52ae6613e390952cf0f27ab4330011fc109b29354adb2"
+    },
+    {
+      "source": "src/xela_msgs/msg/SensorData.msg",
+      "original_sha256": "09885557a7013fa1d1dd3f5f9322116e94d5f1c114f5046f57c054301b1e03df",
+      "destination": "ros/xela_msgs/msg/SensorData.msg",
+      "action": "parameterize",
+      "extracted_sha256": "09885557a7013fa1d1dd3f5f9322116e94d5f1c114f5046f57c054301b1e03df"
+    },
+    {
+      "source": "src/xela_msgs/package.xml",
+      "original_sha256": "4061f4f954f38f7bb78b420f2d7d5c0623fa3a305b385e0c3c1a2f1977dd0a86",
+      "destination": "ros/xela_msgs/package.xml",
+      "action": "parameterize",
+      "extracted_sha256": "9c6272c881cb825df745b2d7d44b2d27e94f79e8dc7ad9f881ae1dc2de0dd976"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+[
+  {
+    "test": "camera_calibration/test_adopt_factory_intrinsics.py",
+    "status": "pass"
+  },
+  {
+    "test": "camera_calibration/utils/test_generate_apriltag_board.py",
+    "status": "pass"
+  },
+  {
+    "test": "capture_gates/test_common.py",
+    "status": "pass"
+  },
+  {
+    "test": "capture_gates/test_stage0_object_extent.py",
+    "status": "pass"
+  },
+  {
+    "test": "capture_gates/test_stage0_rig_visibility.py",
+    "status": "pass"
+  },
+  {
+    "test": "capture_gates/test_stage5_capture_gate.py",
+    "status": "pass"
+  },
+  {
+    "test": "capture_gates/test_stage7_audit.py",
+    "status": "pass"
+  },
+  {
+    "test": "capture_gates/test_stage7_html_layers.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_dataset_export.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_geometry_configuration.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_make_export_session.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_multimodal_recorder.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_playback_session.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_pose_source_contract.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_scene_dataset_forces.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_scene_export_threejs.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_scene_visualizer_3d.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_scene_visualizer_open3d.py",
+    "status": "pass"
+  },
+  {
+    "test": "multimodal_sync/test_sync_core.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_analyze_extrinsic_samples.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_board_extrinsics.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_cad_geometry.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_check_aim.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_compare_aim.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_compute_extrinsics.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_contact_review.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_extrinsics_fit.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_fit_lever_arm_pivot.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_intrinsics_lever_arm_probe.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_joint_pose_fusion.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_marker_placement.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_multi_cam_rig_pose.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_multi_tag_pnp.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_offline_extrinsic_samples.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_offline_refusion.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_offline_tag_diagnostic.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_place_object_preview.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_pose_graph_extrinsics.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_pose_metrics.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_refuse_session_poses.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_rig_fusion.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_rig_fusion_live.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_rig_geometry.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_rig_kalman.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_rig_smoother_offline.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_riser_height_audit.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_savgol_slerp.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_se3_kalman.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_single_tag_pose.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_smooth_session.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_validate_extrinsics_depth.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_view_utils.py",
+    "status": "pass"
+  },
+  {
+    "test": "rig_tracking/test_workspace_overlap.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_alignment_check.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_board_pose.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_check_registration_flip.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_complete_bottom.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_contact_validation.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_detect_board_corners_3d.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_export_mesh_frame_template.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_fuse_segmentation.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_grid_pose.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_locate_object_center.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_mark_anchor_region.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_mesh_align.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_mesh_scene.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_pick_board_corners.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_preview_scan.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_registration_validation.py",
+    "status": "pass"
+  },
+  {
+    "test": "scene_mesh/test_segment_plush.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_build_package.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_correct_pose_delivery.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_project_candidates.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_render_overlays.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_run_cotracker.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_sample_candidates.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_score_motion.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_select_final_points.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_triangulate_and_validate.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_validate_tracks.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_verify_exposure_frame.py",
+    "status": "pass"
+  },
+  {
+    "test": "sparse_tracking/test_visualize_step4_markup_threejs.py",
+    "status": "pass"
+  },
+  {
+    "test": "tactile_sensor/test_baseline_stats.py",
+    "status": "pass"
+  },
+  {
+    "test": "tactile_sensor/test_sensor_parser.py",
+    "status": "pass"
+  },
+  {
+    "test": "tactile_sensor/test_tactile_recorder.py",
+    "status": "pass"
+  },
+  {
+    "test": "tactile_sensor/test_watch_peak.py",
+    "status": "pass"
+  },
+  {
+    "test": "tactile_sensor/test_xela_bridge_node.py",
+    "status": "pass"
+  }
+]

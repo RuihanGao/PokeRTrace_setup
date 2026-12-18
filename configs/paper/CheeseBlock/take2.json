@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "take_id": "CheeseBlock/take2",
+  "role": "validate",
+  "dataset_repository": "Ruihan28/PokeRTrace",
+  "dataset_revision": "82cecca98977569ea316c3486ff6710b89ee22be",
+  "pipeline_version": "v0.1.0",
+  "physical_object_id": "cheeseblock-01",
+  "input_root": "SET_PRIVATE_ARCHIVE_ROOT",
+  "geometry": {
+    "T_rig_from_tactile": {
+      "R": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "t": [
+        0.0,
+        0.0,
+        -0.142363
+      ]
+    },
+    "geometry_origin": "explicit",
+    "geometry_profile": {
+      "cap_origin_to_contact_m": 0.0157,
+      "measured_date": "2026-11-09",
+      "measurement_chain_mm": {
+        "broad_face_to_contact": 4.7,
+        "cap_ring_top_to_broad_face": 11.0,
+        "rig_center_to_marker_ring_bottom": 6.663,
+        "ring_gap": 120.0
+      },
+      "measurement_sources": {
+        "broad_face_to_contact": "operator caliper 2026-10-11",
+        "cap_ring_top_to_broad_face": "force_sensor_cap.stl",
+        "rig_center_to_marker_ring_bottom": "marker_placement.py: 30mm sheet corner-aligned to the 25.2mm pad, down-slope offset 14.72mm calibrated against the board (nominal 15.00). Supersedes the 8.161mm CAD pad-centre value, which assumed a concentric marker.",
+        "ring_gap": "operator caliper 2026-10-12"
+      },
+      "physical_accuracy_status": "PENDING -- filled in at the end of the session.",
+      "profile_id": "cheeseblock_20261109",
+      "rig_model": {
+        "radius_m": 0.020848,
+        "tangential_offset_m": 0.0024,
+        "tilt_deg": 45.0
+      },
+      "schema_version": 1,
+      "scope": "CheeseBlock poke session, 2026-11-09 (two takes on one scene). Byte-identical rig geometry to c11_20261102, yellowtoast_20261102, yellowpuff_20261109 and brownsandwich_20261109 -- same rig, same cameras, same extrinsics (fitted_extrinsics_20261102_loopfix, reused unchanged). Copied rather than referenced so a later re-measurement cannot retroactively alter this delivery.",
+      "sensor_to_rig_rotation": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sensor_to_rig_rotation_validation": "inherited identity; independently unverified",
+      "tactile_offset_m": 0.142363
+    },
+    "missing_pose_policy": "null; no fallback to raw",
+    "rig_field": "rig_pose_joint",
+    "tactile_field": "derive"
+  },
+  "export": {
+    "baseline_force_offset": [
+      [
+        0.010864859729406717,
+        -0.0021104429618453236,
+        0.014122458821948734
+      ],
+      [
+        0.004992053268658225,
+        -0.0025218793252992223,
+        0.02436452684142321
+      ],
+      [
+        0.009946501065085796,
+        -0.008961572872398854,
+        0.015303059927203494
+      ],
+      [
+        0.004714602332035129,
+        -0.008550697289925399,
+        0.016328594372641267
+      ]
+    ],
+    "contact_frames": 590,
+    "contact_max_distance_m": 0.04,
+    "contact_rows_without_position": 0,
+    "contact_threshold_n": 0.26,
+    "missing_world_force_rows": 36
+  },
+  "tracking": {
+    "motion_scores": {
+      "contact_onset_frame": 562,
+      "excluded_cameras": [],
+      "fallback_cameras": [
+        "104122064031",
+        "104122064169",
+        "145522066514"
+      ],
+      "fallback_is_lower_bound": true,
+      "fallback_median_ratio": 0.7028625696765024,
+      "fallback_n": 223,
+      "fallback_p10_ratio": 0.5425382563018076,
+      "fallback_p90_ratio": 0.9111430658695734,
+      "fallback_spearman_rank": 0.4522265699395744,
+      "noise_floor_mm": 0.7,
+      "reference_frame": 534,
+      "sample_points": "data/CheeseBlock_take2_tracking_20261109/sample_points.h5",
+      "session": "scripts/rig_tracking/data/CheeseBlock_poke_take2_20261109",
+      "spearman_anchor_distance_vs_score": 0.31070001300524835,
+      "tracks": "data/CheeseBlock_take2_tracking_20261109/tracks_triangulated.h5"
+    },
+    "sample_points": {
+      "mesh": "data/meshes/20261109_CheeseBlock_01/plush_template_world.obj",
+      "num_points": 400,
+      "observed_surface": "data/meshes/20261109_CheeseBlock_01/plush_template_world_observed_surface.npy",
+      "oversample_factor": 50,
+      "seed": 0
+    },
+    "tracks_all_candidates": {
+      "cameras_dropped_when_packaged": [],
+      "packaged_from": "data/CheeseBlock_take2_tracking_20261109/tracks_all_candidates.h5",
+      "query_frame": 534,
+      "sample_points": "data/CheeseBlock_take2_tracking_20261109/sample_points.h5",
+      "session": "scripts/rig_tracking/data/CheeseBlock_poke_take2_20261109",
+      "start_frame": 534
+    },
+    "tracks_selected_100": {
+      "alpha_motion": 0.4,
+      "beta_track": 0.2,
+      "cameras_dropped_when_packaged": [],
+      "coverage_gap_max_mm": 15.764703989922516,
+      "coverage_gap_median_mm": 6.291389637318272,
+      "coverage_radius_m": 0.02,
+      "delta_coverage": 0.75,
+      "excluded_cameras": [],
+      "fallback_ratio_applied": 0.7028625696765024,
+      "gamma_multiview": 0.15,
+      "huber_delta_px": 5.0,
+      "irls_iters": 5,
+      "min_cameras": 2,
+      "min_valid_frames": 50,
+      "motion_scores": "data/CheeseBlock_take2_tracking_20261109/motion_scores.h5",
+      "n_candidates": 400,
+      "n_eligible": 379,
+      "n_selected": 100,
+      "nn_distance_median_mm": 9.092490234597298,
+      "nn_distance_min_mm": 5.239741491079481,
+      "noise_floor_mm": 0.7,
+      "packaged_from": "data/CheeseBlock_take2_tracking_20261109/tracks_selected_100.h5",
+      "query_frame": 534,
+      "ranked_within_source": true,
+      "sample_points": "data/CheeseBlock_take2_tracking_20261109/sample_points.h5",
+      "selected_from": "data/CheeseBlock_take2_tracking_20261109/tracks_triangulated.h5",
+      "session": "scripts/rig_tracking/data/CheeseBlock_poke_take2_20261109",
+      "spearman_anchor_distance_vs_score": 0.23681968196819678,
+      "start_frame": 534
+    }
+  },
+  "reconstruction_status": "evidence-backed recipe reconstruction, not complete original command transcript",
+  "limitations": [
+    "No execution-time commit/dirty patch recorded (camera_meta git_commit is null)",
+    "No immutable execution environment lock or checkpoint-to-take binding",
+    "Full ordered command transcript and all operator selections not certified complete",
+    "Sensor sample timestamp/sequence and per-camera exposure timestamps absent in capture manifest",
+    "No matching native high-rate force recording found",
+    "Off-workspace backup location and restore verification unknown",
+    "Raw-to-final numerical replay not executed in this audit"
+  ]
+}
