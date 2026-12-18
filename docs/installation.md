@@ -1,6 +1,6 @@
 # Installation boundaries
 
-Source checkouts require **Git 2.30+** because this repository uses SHA-256 object IDs. Git 2.56.1 is tested. Installing the release wheel requires no Git. Original SHA-1 commits are preserved in [the archive](https://github.com/RuihanGao/PokeRTrace_setup-sha1-archive); [commit mapping](../provenance/git_object_migration.json) links equivalent history.
+Source checkouts require **Git 2.30+** because this repository uses SHA-256 object IDs. Git 2.56.1 is tested. Installing the release wheel requires no Git. Original SHA-1 commits are preserved in [the original-history bundle](https://github.com/RuihanGao/PokeRTrace_setup/releases/download/v0.1.0/PokeRTrace-sha1-history.bundle); [commit mapping](../provenance/git_object_migration.json) links equivalent history.
 
 Base reader (tested separately): Python 3.10+, NumPy, h5py and jsonschema. Install with `pip install .`; `.[hub]` adds selective Hub downloads. No GPU/hardware module is imported by `pokertrace`.
 
