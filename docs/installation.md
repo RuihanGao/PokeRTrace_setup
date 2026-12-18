@@ -1,5 +1,7 @@
 # Installation boundaries
 
+Source checkouts require **Git 2.30+** because this repository uses SHA-256 object IDs. Git 2.56.1 is tested. Installing the release wheel requires no Git. Original SHA-1 commits are preserved in [the archive](https://github.com/RuihanGao/PokeRTrace_setup-sha1-archive); [commit mapping](../provenance/git_object_migration.json) links equivalent history.
+
 Base reader (tested separately): Python 3.10+, NumPy, h5py and jsonschema. Install with `pip install .`; `.[hub]` adds selective Hub downloads. No GPU/hardware module is imported by `pokertrace`.
 
 Offline geometry/processing: `pip install '.[processing]'`. Preserve Open3D 0.19.0 indexed mesh behavior; raw OBJ vertex indexing may differ after the historical loader merges vertices. Optional `.[visualization]` adds plotting/video inspection. Do not mix `opencv-python-headless` and `opencv-contrib-python` in one environment; the acquisition/calibration tools need contrib ArUco support.

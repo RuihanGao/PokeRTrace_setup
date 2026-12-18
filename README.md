@@ -28,7 +28,7 @@ Use **Python 3.10 or newer**. These commands need no GPU, camera, ROS, or model 
 # Install the released reader in a new environment.
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install 'pokertrace[hub] @ git+https://github.com/RuihanGao/PokeRTrace_setup.git@v0.1.0'
+python -m pip install 'pokertrace[hub] @ https://github.com/RuihanGao/PokeRTrace_setup/releases/download/v0.1.0/pokertrace-0.1.0-py3-none-any.whl'
 
 # Download BrownSandwich/take1 from the immutable paper dataset revision.
 pokertrace download BrownSandwich/take1 \
@@ -64,7 +64,7 @@ xyz, valid = capture.valid_xyz()               # World coordinates in metres
 
 ### Plot force and inspect tracking
 
-Clone the repository to use the example scripts. Run the following from its root, with the reader environment active:
+Use **Git 2.30+** to clone this SHA-256 repository and use the example scripts. Run the following from its root, with the reader environment active:
 
 ```bash
 git clone https://github.com/RuihanGao/PokeRTrace_setup.git

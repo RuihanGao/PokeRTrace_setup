@@ -1,0 +1,13 @@
+{
+  "source_repository": "https://github.com/RuihanGao/PokeRTrace_setup-sha1-archive",
+  "destination_repository": "https://github.com/RuihanGao/PokeRTrace_setup",
+  "source_object_format": "sha1",
+  "destination_object_format": "sha256",
+  "mapping": {
+    "20d1dd623969c31c8392d43c1b9b535d00bcea26": "311d492269735802389b2ba95414250c2e71ffc5d8c335da1899cd94ae930db4",
+    "bde3b74749fd109e96f9f9bada8e026d8afc02a4": "20b3651486f1c2fee1c873c9079761c0c55a6780bcacc7b8ce9f093c59eedd3d",
+    "bbaeb6526daaad8ad4c61fdc92b10bf5d06e5dcb": "6729119f1ecee50a922dd0dfc40001ba692543b3f595998a2c64aa3cd3e9acdc",
+    "f6d10b9db2c443c0984679401286e345ca191fb1": "0b744d9aa16b79200763f8a12269712f174af656623aef1bc0eb568045e8ec5f"
+  },
+  "verification": "All file bytes, modes, authors, dates, messages and parent relationships preserved; initial SHA-1 signature retained in archived original only."
+}
